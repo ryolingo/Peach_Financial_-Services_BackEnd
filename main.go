@@ -1,17 +1,18 @@
 package main
 
-import
-(
+import (
+	"log"
 	"net/http"
-	"fmt"	
-	"./handler"
+	"financial-app/handler"
 )
 
-func main()
-{
-	// ルーティングをhandlerに紐づける
+func main() {
+	// "/api/financial_data" URLへのアクセスがあったら、handler.GetFinancialData関数を呼び出すよ
 	http.HandleFunc("/api/financial_data", handler.GetFinancialData)
-	// サーバー起動
-	log.Println("Webサーバーをポート8080で起動します...")
-	log.Fatal(http.ListenAndServe(":8080", nil))
+
+	// サーバーをポート8080で起動
+	log.Println("Webサーバーをポート8080で起動...")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
+		log.Fatal("サーバーの起動に失敗: ", err)
+	}
 }
