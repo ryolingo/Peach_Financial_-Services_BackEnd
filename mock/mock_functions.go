@@ -37,6 +37,8 @@ func ExtractDummyData(zipReader io.Reader) (*model.FinancialData, error) {
 	}
 
 	data := &model.FinancialData{
+        CompanyName: "株式会社Peach Financial",
+        SubmitDate:  "2025-10-21",
         Sales:       100000000,
         Profit:      5000000,
     }
