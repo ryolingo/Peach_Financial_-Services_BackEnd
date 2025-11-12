@@ -126,6 +126,7 @@ export default function Home() {
             <MapSvg
               viewBox={JapanMap.viewBox}
               className="w-full h-full"
+              paddingY={10}
               role="img"
               aria-labelledby="japan-map-title"
             >
