@@ -27,9 +27,7 @@ bun install
 
 ```bash
 bun run dev
-```ß
-
----
+```
 
 ### 付録: O スコア計算ロジック（抜粋）
 
