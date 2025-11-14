@@ -16,6 +16,7 @@ func GetFinancialData(w http.ResponseWriter, r *http.Request) {
 	// クエリパラメータから期間を取得（デフォルト値を設定）
 	startDate := r.URL.Query().Get("start_date")
 	endDate := r.URL.Query().Get("end_date")
+	companyName := r.URL.Query().Get("company_name")
 	if startDate == "" {
 		startDate = "2024-10-01"  // 過去の日付に変更
 	}
@@ -56,4 +57,38 @@ func GetFinancialData(w http.ResponseWriter, r *http.Request) {
 		log.Printf("JSONエンコードエラー: %v", err)
 	}
 	log.Println("JSONレスポンスを返却しました")
+	
+	// 4. 決めた会社名だけのdocIDだけを羅列した配列を作る
+	docID, err := edinet_api.CompanydocIDs(docs,companyName)
+	if err != nil {
+		log.Printf("会社名でのソートを失敗しました: %v", err)
+		http.Error(w, "会社名でのソートに失敗しました", http.StatusInternalServerError)
+		return
+	}
+	fmt.Printf("✅ docIDのソートが完了しました %v" ,docID)
+	log.Println("✅ docIDのソートが完了しました")
+
+
+	// 5. 提出書類一覧の取得（4のdocIDを用い、edinet_api.GetDocumentFile()を呼び出し、ZIPファイルをダウンロード）
+	zipReader, err := edinet_api.GetDocumentFile(docID)
+	if err != nil {
+		fmt.Println("EDINETドキュメントファイル取得エラー:", err)
+    	return
+	}
+	fmt.Println("取得したZIPファイル一覧:", zipReader)
+	// 6. 取得したZIPファイルの展開とXBRLファイルの保存
+	err = edinet_api.Meltzip(zipReader)
+	if err != nil {
+		fmt.Println("ZIPファイル展開エラー:", err)
+		return
+	}
+	fmt.Println("✅ ZIPファイルを展開し、XBRLファイルを保存しました。")
+	// 7. XBRLファイルからの抽出(map[string]stringの形で返した)
+	results, err := edinet_api.GetXBRLContent(docID)
+	if err != nil {
+		fmt.Println("XBRLから取り出せませんでした", err)
+		return
+	}
+	fmt.Println("大成功！",results)
+
 }
