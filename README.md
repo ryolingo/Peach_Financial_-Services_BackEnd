@@ -1,3 +1,37 @@
+## <Frontend>
+
+### 1. Bun のインストール
+
+1. 公式インストーラの実行
+   ```bash
+   curl -fsSL https://bun.sh/install | bash
+   ```
+2. シェルの初期化ファイル（例: `~/.zshrc`）へ以下を追記して PATH を通す
+   ```bash
+   export BUN_INSTALL="$HOME/.bun"
+   export PATH="$BUN_INSTALL/bin:$PATH"
+   ```
+3. 確認
+   ```bash
+   bun --version
+   ```
+
+### 2. 依存関係のインストール
+
+```bash
+cd frontend
+bun install
+```
+
+### 3. 開発サーバーの起動
+
+```bash
+bun run dev
+```
+
+### 付録: O スコア計算ロジック（抜粋）
+
+```go
 // CalculateOScore は FinancialData から Oスコアを計算します。
 // (注: XBRLデータパース時にゼロ除算が発生しないよう事前チェックが必要です)
 func CalculateOScore(data FinancialData) (OScoreResult, error) {
@@ -95,6 +129,7 @@ func CalculateOScore(data FinancialData) (OScoreResult, error) {
 		Score:       score,
 		Probability: probability,
 	}
-	
+
 	return result, nil
 }
+```
