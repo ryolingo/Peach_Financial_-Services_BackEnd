@@ -11,6 +11,9 @@ import (
 	"sort"
 	"strings"
 	"time"
+	"archive/zip"
+	"regexp"
+	"encoding/xml"
 )
 
 // EDINET API レスポンス構造体
@@ -24,8 +27,19 @@ type EdinetResponse struct {
 		DocID      string `json:"docID"`
 		SubmitDate string `json:"submitDateTime"`
 		FilerName  string `json:"filerName"`
+		XbrlFlag    string `json:"xbrlFlag"`
+		DocTypeCode string `json:"docTypeCode"`
 	} `json:"results"`
 }
+
+type GenericElement struct {
+	XMLName    xml.Name
+	UnitRef    string `xml:"unitRef,attr"`
+	ContextRef string `xml:"contextRef,attr"`
+	Decimals   string `xml:"decimals,attr"`
+	Value      string `xml:",chardata"`
+}
+
 
 // ✅ EDINET APIから指定期間のデータを取得
 func GetDocuments(startDateStr, endDateStr string) ([]EdinetResponse, error) {
@@ -122,31 +136,15 @@ func GetDocuments(startDateStr, endDateStr string) ([]EdinetResponse, error) {
 	return allResponses, nil
 }
 
-func GetDocumentFile(docID string) (io.Reader, error) {
-	apikey := strings.TrimSpace(os.Getenv("API_KEY"))
-	if apikey == "" {
-		return nil, fmt.Errorf("API_KEYが未設定です。環境変数 API_KEY を設定してください")
-	}
-	// Azure API Management 互換: クエリは subscription-key/Subscription-Key 両方付与
-	base := fmt.Sprintf("https://api.edinet-fsa.go.jp/api/v2/documents/%s", docID)
-	u, _ := neturl.Parse(base)
-	q := u.Query()
-	q.Set("type", "1")
-	q.Set("subscription-key", apikey)
-	q.Set("Subscription-Key", apikey)
-	u.RawQuery = q.Encode()
-	url := u.String()
+func GetDocumentFile(docIDs []string) ([]string, error) {
+	apikey := os.Getenv("API_KEY")
+	var allFiles []string
+	for _, docID := range docIDs {
+		fmt.Println("取得するdocID:", docID)
+	url := fmt.Sprintf("https://api.edinet-fsa.go.jp/api/v2/documents/%s?type=1&Subscription-Key=%s", docID, apikey)
 	fmt.Println("⬇️ ダウンロード中:", url)
 
-	req, err := http.NewRequest("GET", url, nil)
-	if err != nil {
-		return nil, err
-	}
-	req.Header.Set("Ocp-Apim-Subscription-Key", apikey)
-	req.Header.Set("Subscription-Key", apikey)
-	req.Header.Set("X-API-KEY", apikey)
-	req.Header.Set("X-Api-Key", apikey)
-	resp, err := http.DefaultClient.Do(req)
+	resp, err := http.Get(url)
 	if err != nil {
 		panic(err)
 	}
@@ -154,18 +152,21 @@ func GetDocumentFile(docID string) (io.Reader, error) {
 
 	if resp.StatusCode != 200 {
 		body, _ := io.ReadAll(resp.Body)
-		return nil, fmt.Errorf("HTTPエラー: %d; %s", resp.StatusCode, string(body))
+		return nil, fmt.Errorf("HTTPエラー: %d\n%s", resp.StatusCode, body)
 	}
 
-	zipFile := "edinet_doc.zip"
+	zipFile := fmt.Sprintf("edinet_%s_doc.zip", docID)
+
 	out, err := os.Create(zipFile)
 	if err != nil {
 		panic(err)
 	}
 	io.Copy(out, resp.Body)
 	out.Close()
-	fmt.Println("✅ ZIP保存完了:", zipFile)
-	return os.Open(zipFile)
+	allFiles = append(allFiles,zipFile)
+}
+	fmt.Println(allFiles)
+	return allFiles, nil
 }
 
 // 最新の edinet_raw_*.json 以外を削除する
@@ -200,4 +201,285 @@ func cleanupRawFilesKeepLatest() {
 	if removed > 0 {
 		fmt.Printf("🧹 Cleaned raw files: kept %s, removed %d files\n", keep, removed)
 	}
+}
+
+//docIDを会社名を使ってソートをする
+func CompanydocIDs(docs []EdinetResponse,companyName string) ([]string, error) {
+	var docID []string
+	if len(docs) > 0 {
+		for day := 0; day < len(docs); day++ {
+		for i := 0; i < len(docs[day].Results); i++ {
+			if (docs[day].Results[i].XbrlFlag == "1" && docs[day].Results[i].DocTypeCode == "120") {
+			if docs[day].Results[i].FilerName == companyName {
+    	docID = append(docID, docs[day].Results[i].DocID)
+			}
+		}
+		}
+	}
+	}
+	return docID ,nil
+}
+//zipの解凍
+func Meltzip(Docs []string) error {
+	for _, docs := range Docs {
+		r, err := zip.OpenReader(docs)
+		if err != nil {
+			return err
+		}
+		defer r.Close()
+
+		for _, f := range r.File {
+			if !strings.HasSuffix(f.Name, ".xbrl")  {
+				continue // .xbrl以外はスキップ
+			}
+			rc, err := f.Open()
+			if err != nil {
+				return err
+			}
+			defer rc.Close()
+			newdocs := docs[:len(docs)-8]
+			dest := "./extracted_" + newdocs
+			path := filepath.Join(dest, f.Name)
+			if f.FileInfo().IsDir() {
+				if err := os.MkdirAll(path, f.Mode()); err != nil {
+					return err
+				}
+				continue
+			}
+
+			//親ディレクトリを作成
+			if err := os.MkdirAll(filepath.Dir(path), os.ModePerm); err != nil {
+				return err
+			}
+
+			//ファイル作成
+			outFile, err := os.OpenFile(path, os.O_WRONLY|os.O_CREATE|os.O_TRUNC, f.Mode())
+			if err != nil {
+				return err
+			}
+			defer outFile.Close()
+
+			//内容コピー
+			if _, err := io.Copy(outFile, rc); err != nil {
+				return err
+			}
+		}
+	}
+
+	return nil
+}
+//XBRLの中身の情報を取得する
+func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
+	var allResults []map[string]string
+	for _, docID := range docIDs {
+		// XBRLファイルのあるフォルダ
+		xbrlDir := filepath.Join("extracted_edinet_" + docID, "XBRL", "PublicDoc")
+
+		// フォルダ内の .xbrl ファイルを探す
+		files, err := filepath.Glob(filepath.Join(xbrlDir, "*.xbrl"))
+		if err != nil {
+			fmt.Printf("XBRLファイル検索エラー: %v", err)
+			return nil,err
+		}
+		if len(files) == 0 {
+			fmt.Printf("XBRLファイルが見つかりません: %s", xbrlDir)
+			return nil,err
+		}
+
+		// 最初のXBRLファイルを開く
+		file, err := os.Open(files[0])
+		if err != nil {
+			fmt.Printf("ファイルオープンエラー: %v", err)
+			return nil,err
+		}
+		defer file.Close()
+
+		decoder := xml.NewDecoder(file)
+
+		results := map[string]string{
+			"会社名":    "",
+			"提出日時":  "",
+			"本店所在地":    "",
+			"総資産":    "",
+			"負債総額":  "",
+			"純資産":    "",
+			"当期純利益": "",
+			"流動資産":   "",
+			"流動負債":   "",
+			"営業キャッシュフロー": "",
+			"前期純利益":  "",
+			"減価償却費":  "",
+		}
+
+		for {
+			tok, err := decoder.Token()
+			if err != nil {
+				break
+			}
+			switch se := tok.(type) {
+			case xml.StartElement:
+				var elem GenericElement
+
+				if se.Name.Local == "Liabilities" {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
+						results["負債総額"] = elem.Value
+					}
+				}
+
+				if se.Name.Local == "NetAssets" {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
+						results["純資産"] = elem.Value
+					}
+				}
+
+				if se.Name.Local == "NetIncomeLossSummaryOfBusinessResults" {
+					decoder.DecodeElement(&elem, &se)
+				
+					// 今期（CurrentYearDuration）
+					if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
+						results["当期純利益"] = elem.Value
+					}
+				
+					// 前期（Prior1YearDuration）
+					if strings.Contains(elem.ContextRef, "Prior1YearDuration") {
+						results["前期純利益"] = elem.Value
+					}
+				}
+				
+				if se.Name.Local == "Assets"  {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
+						results["総資産"] = elem.Value
+					}
+				}
+
+				if se.Name.Local == "AddressOfRegisteredHeadquarterCoverPage" {
+					decoder.DecodeElement(&elem, &se)
+				
+					// 都道府県名だけを抽出
+					re := regexp.MustCompile(`^(東京都|北海道|(?:京都|大阪)府|.{2,3}県)`)
+					match := re.FindString(elem.Value)
+					if match != "" {
+						// ローマ字に変換する
+						prefMap := map[string]string{
+							"北海道":  "Hokkaido",
+							"青森県":  "Aomori",
+							"岩手県":  "Iwate",
+							"宮城県":  "Miyagi",
+							"秋田県":  "Akita",
+							"山形県":  "Yamagata",
+							"福島県":  "Fukushima",
+							"茨城県":  "Ibaraki",
+							"栃木県":  "Tochigi",
+							"群馬県":  "Gunma",
+							"埼玉県":  "Saitama",
+							"千葉県":  "Chiba",
+							"東京都":  "Tokyo",
+							"神奈川県": "Kanagawa",
+							"新潟県":  "Niigata",
+							"富山県":  "Toyama",
+							"石川県":  "Ishikawa",
+							"福井県":  "Fukui",
+							"山梨県":  "Yamanashi",
+							"長野県":  "Nagano",
+							"岐阜県":  "Gifu",
+							"静岡県":  "Shizuoka",
+							"愛知県":  "Aichi",
+							"三重県":  "Mie",
+							"滋賀県":  "Shiga",
+							"京都府":  "Kyoto",
+							"大阪府":  "Osaka",
+							"兵庫県":  "Hyogo",
+							"奈良県":  "Nara",
+							"和歌山県": "Wakayama",
+							"鳥取県":  "Tottori",
+							"島根県":  "Shimane",
+							"岡山県":  "Okayama",
+							"広島県":  "Hiroshima",
+							"山口県":  "Yamaguchi",
+							"徳島県":  "Tokushima",
+							"香川県":  "Kagawa",
+							"愛媛県":  "Ehime",
+							"高知県":  "Kochi",
+							"福岡県":  "Fukuoka",
+							"佐賀県":  "Saga",
+							"長崎県":  "Nagasaki",
+							"熊本県":  "Kumamoto",
+							"大分県":  "Oita",
+							"宮崎県":  "Miyazaki",
+							"鹿児島県": "Kagoshima",
+							"沖縄県":  "Okinawa",
+						}
+				
+						if roman, ok := prefMap[match]; ok {
+							results["本店所在地"] = roman
+						} else {
+							results["本店所在地"] = match
+						}
+					} else {
+						results["本店所在地"] = elem.Value // もし抽出失敗したら全体を残す
+					}
+				}
+				
+
+				if se.Name.Local == "CurrentAssets"  {
+					decoder.DecodeElement(&elem, &se)
+					
+					results["流動資産"] = elem.Value
+					
+				}
+				
+				if se.Name.Local == "CurrentLiabilities" {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
+						results["流動負債"] = elem.Value
+					}
+				}
+
+				if se.Name.Local == "CashFlowsFromUsedInOperatingActivitiesIFRSSummaryOfBusinessResults"  {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
+						results["営業キャッシュフロー"] = elem.Value
+					}
+				}
+
+				if se.Name.Local == "CompanyNameCoverPage" {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "FilingDateInstant") {
+						results["会社名"] = elem.Value
+					}
+				}
+
+				if se.Name.Local == "FilingDateCoverPage" {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "FilingDateInstant") {
+						results["提出日時"] = elem.Value
+					}
+				}
+
+				if se.Name.Local == "DepreciationAndAmortizationOperatingExpensesIFRS" {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
+						results["減価償却費"] = elem.Value
+					}
+				}
+
+			}
+		}
+
+		fmt.Println("──────────────────────────────")
+		fmt.Println("📄 docID:", docID)
+		for k, v := range results {
+			if v != "" {
+				fmt.Printf("%s: %s \n", k, v)
+			} else {
+				fmt.Printf("%s: （該当データなし）\n", k)
+			}
+		}
+
+		allResults = append(allResults,results)
+	}
+	return allResults,nil
 }
