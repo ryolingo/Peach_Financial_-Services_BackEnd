@@ -14,6 +14,8 @@ import (
 	"archive/zip"
 	"regexp"
 	"encoding/xml"
+	"math"
+	"strconv"
 )
 
 // EDINET API レスポンス構造体
@@ -40,6 +42,32 @@ type GenericElement struct {
 	Value      string `xml:",chardata"`
 }
 
+// 営業CFに該当するタグ一覧
+var OperatingCFTags = []string{
+	"NetCashProvidedByUsedInOperatingActivitiesSummaryOfBusinessResults",
+	"NetCashProvidedByUsedInOperatingActivities",
+	"NetCashProvidedByOperatingActivities",
+
+	// IFRS
+	"CashFlowsFromUsedInOperatingActivitiesIFRSSummaryOfBusinessResults",
+	"CashFlowsFromUsedInOperatingActivities",
+	"CashFlowsFromOperatingActivities",
+
+	// US GAAP
+	"NetCashProvidedByUsedInOperatingActivitiesUSGAAPSummaryOfBusinessResults",
+	"NetCashProvidedByUsedInOperatingActivitiesUSGAAP",
+	"NetCashProvidedByOperatingActivitiesUSGAAP",
+}
+
+// タグ一覧に含まれているか
+func containsTag(tag string, list []string) bool {
+	for _, t := range list {
+		if t == tag {
+			return true
+		}
+	}
+	return false
+}
 
 // ✅ EDINET APIから指定期間のデータを取得
 func GetDocuments(startDateStr, endDateStr string) ([]EdinetResponse, error) {
@@ -438,12 +466,14 @@ func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
 					}
 				}
 
-				if se.Name.Local == "CashFlowsFromUsedInOperatingActivitiesIFRSSummaryOfBusinessResults"  {
+				if containsTag(se.Name.Local, OperatingCFTags) {
 					decoder.DecodeElement(&elem, &se)
 					if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
 						results["営業キャッシュフロー"] = elem.Value
 					}
 				}
+				
+				
 
 				if se.Name.Local == "CompanyNameCoverPage" {
 					decoder.DecodeElement(&elem, &se)
@@ -482,4 +512,97 @@ func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
 		allResults = append(allResults,results)
 	}
 	return allResults,nil
+}
+//Oscoreを計算する
+func Oscore(data []map[string]string) (float64, error) {
+
+
+	// 使うキー一覧
+	keys := []string{
+		"総資産",
+		"負債総額",
+		"当期純利益",
+		"流動資産",
+		"流動負債",
+		"営業キャッシュフロー",
+		"前期純利益",
+	}
+
+	// float64 の値を入れるマップ
+	values := make(map[string]float64)
+
+	// --- 当期データ data[0] ---
+	for _, k := range keys {
+		v := data[0][k]
+		f, err := strconv.ParseFloat(v, 64)
+		if err != nil {
+			return 0, fmt.Errorf("%s の数値変換に失敗（当期）: %v", k, err)
+		}
+		values[k] = f
+	}
+
+	// --- 値を取り出す ---
+	総資産 := values["総資産"]
+	負債総額 := values["負債総額"]
+	当期純利益 := values["当期純利益"]
+	流動資産 := values["流動資産"]
+	流動負債 := values["流動負債"]
+	営業CF := values["営業キャッシュフロー"]
+	前期純利益 := values["前期純利益"]
+
+	if 総資産 == 0 {
+		return 0, fmt.Errorf("総資産が 0 です")
+	}
+
+	GNP物価水準指数 := 1.0 // 仮の値
+
+	// --- X1〜X9 ---
+	X1 := math.Log(総資産 / GNP物価水準指数)
+	X2 := 負債総額 / 総資産
+	X3 := (流動資産 - 流動負債) / 総資産
+
+	X4 := 0.0
+	if 流動資産 != 0 {
+		X4 = 流動負債 / 流動資産
+	}
+
+	var X5 float64
+	if 負債総額 > 総資産 {
+		X5 = 1
+	} else {
+		X5 = 0
+	}
+
+	X6 := 当期純利益 / 総資産
+
+	X7 := 0.0
+	if 負債総額 != 0 {
+		X7 = 営業CF / 負債総額
+	}//ayasiiiii
+
+	var X8 float64
+	if 当期純利益 < 0 && 前期純利益 < 0 {
+		X8 = 1
+	} else {
+		X8 = 0
+	}
+
+	X9 := 0.0
+	if (当期純利益 + 前期純利益) != 0 {
+		X9 = (当期純利益 - 前期純利益) / (当期純利益 + 前期純利益)
+	}
+
+	// --- O-score 計算 ---
+	T := -1.32 -
+		0.407*X1 +
+		6.03*X2 -
+		1.43*X3 +
+		0.757*X4 -
+		1.72*X5 -
+		2.37*X6 -
+		1.83*X7 +
+		0.285*X8 -
+		0.521*X9
+
+	return T, nil
 }

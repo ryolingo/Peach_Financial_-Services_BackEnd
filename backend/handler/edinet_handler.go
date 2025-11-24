@@ -7,6 +7,7 @@ import (
 	"net/http"
 	"os"
 	"financial-app/edinet_api"
+	"math"
 )
 
 func GetFinancialData(w http.ResponseWriter, r *http.Request) {
@@ -91,4 +92,12 @@ func GetFinancialData(w http.ResponseWriter, r *http.Request) {
 	}
 	fmt.Println("大成功！",results)
 
+	oscore, err := edinet_api.Oscore(results)
+	if err != nil {
+		fmt.Println("Oscoreの計算に失敗しました", err)
+		return
+	}
+	fmt.Printf("Oscoreの計算結果: %.4f\n", oscore)
+	log.Printf("Oscoreの計算結果: %.4f\n", oscore)
+	fmt.Printf("倒産確率: %.9f%%\n", (1/(1+math.Exp(-oscore)))*100)
 }
