@@ -16,15 +16,20 @@ func GetFinancialData(w http.ResponseWriter, r *http.Request) {
 	// 1. EDINET APIから書類リストを取得
 	// クエリパラメータから期間を取得（デフォルト値を設定）
 	startDate := r.URL.Query().Get("start_date")
-	endDate := r.URL.Query().Get("end_date")
-	companyName := r.URL.Query().Get("company_name")
 	if startDate == "" {
-		startDate = "2024-10-01"  // 過去の日付に変更
+		http.Error(w, "start_dateパラメータが必要です", http.StatusBadRequest)
+		return
 	}
+	endDate := r.URL.Query().Get("end_date")
 	if endDate == "" {
-		endDate = "2024-10-05"    // 短い期間でテスト
+		fmt.Println("endDateが空です。startDateと同じに設定します。")
+		endDate = startDate
 	}
-
+	companyName := r.URL.Query().Get("company_name")
+	if companyName == "" {
+		http.Error(w, "company_nameパラメータが必要です", http.StatusBadRequest)
+		return
+	}
 	docs, err := edinet_api.GetDocuments(startDate, endDate)
 	if err != nil {
 		log.Printf("EDINET APIからのデータ取得に失敗しました: %v", err)
@@ -77,6 +82,7 @@ func GetFinancialData(w http.ResponseWriter, r *http.Request) {
     	return
 	}
 	fmt.Println("取得したZIPファイル一覧:", zipReader)
+	
 	// 6. 取得したZIPファイルの展開とXBRLファイルの保存
 	err = edinet_api.Meltzip(zipReader)
 	if err != nil {
@@ -84,6 +90,7 @@ func GetFinancialData(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	fmt.Println("✅ ZIPファイルを展開し、XBRLファイルを保存しました。")
+
 	// 7. XBRLファイルからの抽出(map[string]stringの形で返した)
 	results, err := edinet_api.GetXBRLContent(docID)
 	if err != nil {
@@ -92,6 +99,7 @@ func GetFinancialData(w http.ResponseWriter, r *http.Request) {
 	}
 	fmt.Println("大成功！",results)
 
+	// 8. O-scoreの計算
 	oscore, err := edinet_api.Oscore(results)
 	if err != nil {
 		fmt.Println("Oscoreの計算に失敗しました", err)

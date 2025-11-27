@@ -33,7 +33,7 @@ type EdinetResponse struct {
 		DocTypeCode string `json:"docTypeCode"`
 	} `json:"results"`
 }
-
+// 必要なXML要素構造体
 type GenericElement struct {
 	XMLName    xml.Name
 	UnitRef    string `xml:"unitRef,attr"`
@@ -59,7 +59,7 @@ var OperatingCFTags = []string{
 	"NetCashProvidedByOperatingActivitiesUSGAAP",
 }
 
-// タグ一覧に含まれているか
+// タグ一覧に含まれているか(func GetXBRLContent()にて使用)
 func containsTag(tag string, list []string) bool {
 	for _, t := range list {
 		if t == tag {
@@ -244,6 +244,9 @@ func CompanydocIDs(docs []EdinetResponse,companyName string) ([]string, error) {
 		}
 		}
 	}
+	}
+	if len(docID) == 0 {
+		return nil , fmt.Errorf("len(docID) == 0")
 	}
 	return docID ,nil
 }
@@ -578,7 +581,7 @@ func Oscore(data []map[string]string) (float64, error) {
 	X7 := 0.0
 	if 負債総額 != 0 {
 		X7 = 営業CF / 負債総額
-	}//ayasiiiii
+	}
 
 	var X8 float64
 	if 当期純利益 < 0 && 前期純利益 < 0 {
@@ -589,7 +592,7 @@ func Oscore(data []map[string]string) (float64, error) {
 
 	X9 := 0.0
 	if (当期純利益 + 前期純利益) != 0 {
-		X9 = (当期純利益 - 前期純利益) / (当期純利益 + 前期純利益)
+		X9 = (当期純利益 - 前期純利益) / (math.Abs(当期純利益) + math.Abs(前期純利益))
 	}
 
 	// --- O-score 計算 ---
@@ -598,10 +601,10 @@ func Oscore(data []map[string]string) (float64, error) {
 		6.03*X2 -
 		1.43*X3 +
 		0.757*X4 -
-		1.72*X5 -
-		2.37*X6 -
-		1.83*X7 +
-		0.285*X8 -
+		2.37*X5 -
+		1.83*X6 +
+		0.285*X7 -
+		1.72*X8 -
 		0.521*X9
 
 	return T, nil
