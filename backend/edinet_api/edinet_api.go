@@ -861,4 +861,5 @@ func SAFscore(data []map[string]string) (float64, error) {
 	X4 := 支払利息 / 売上高 * 100
 	SAF := 0.01036*X1 + 0.02682*X2 + 0.06610*X3 + 0.02368*X4 + 0.70773
 	return SAF, nil
+	
 }
