@@ -2,1920 +2,2683 @@
   {
     "metadata": {
       "resultset": {
-        "count": 273
+        "count": 382
       }
     },
     "results": [
       {
-        "docID": "S100VSOT",
-        "submitDateTime": "2025-05-22 09:00",
-        "filerName": "株式会社ダイセキ環境ソリューション",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSOO",
-        "submitDateTime": "2025-05-22 09:00",
-        "filerName": "株式会社ｉｓｐａｃｅ",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VRPE",
-        "submitDateTime": "2025-05-22 09:00",
-        "filerName": "フィデリティ投信株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "160"
-      },
-      {
-        "docID": "S100VLXZ",
-        "submitDateTime": "2025-05-22 09:00",
-        "filerName": "野村アセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VS1B",
-        "submitDateTime": "2025-05-22 09:01",
-        "filerName": "ドイチェ・アセット・マネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VOPS",
-        "submitDateTime": "2025-05-22 09:01",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
+        "docID": "S100VRMS",
+        "submitDateTime": "2025-05-23 09:00",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "120"
       },
       {
-        "docID": "S100VPAF",
-        "submitDateTime": "2025-05-22 09:01",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
+        "docID": "S100VSDV",
+        "submitDateTime": "2025-05-23 09:00",
+        "filerName": "株式会社エストラスト",
         "xbrlFlag": "1",
         "docTypeCode": "120"
       },
       {
-        "docID": "S100VNHO",
-        "submitDateTime": "2025-05-22 09:01",
+        "docID": "S100VR0T",
+        "submitDateTime": "2025-05-23 09:00",
         "filerName": "ＳＢＩアセットマネジメント株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "160"
+        "docTypeCode": "120"
       },
       {
-        "docID": "S100VEAN",
-        "submitDateTime": "2025-05-22 09:02",
-        "filerName": "楽天投信投資顧問株式会社",
+        "docID": "S100VMHU",
+        "submitDateTime": "2025-05-23 09:00",
+        "filerName": "アムンディ・ジャパン株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "120"
       },
       {
-        "docID": "S100VPA8",
-        "submitDateTime": "2025-05-22 09:02",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VR65",
-        "submitDateTime": "2025-05-22 09:02",
-        "filerName": "アセットマネジメントＯｎｅ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "160"
-      },
-      {
-        "docID": "S100VS17",
-        "submitDateTime": "2025-05-22 09:02",
-        "filerName": "インベスコ・アセット・マネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VOPT",
-        "submitDateTime": "2025-05-22 09:02",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VLXV",
-        "submitDateTime": "2025-05-22 09:03",
+        "docID": "S100VLZS",
+        "submitDateTime": "2025-05-23 09:00",
         "filerName": "野村アセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "120"
       },
       {
-        "docID": "S100VR64",
-        "submitDateTime": "2025-05-22 09:03",
-        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "docID": "S100VSNX",
+        "submitDateTime": "2025-05-23 09:00",
+        "filerName": "秋元　之浩",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT4H",
+        "submitDateTime": "2025-05-23 09:00",
+        "filerName": "株式会社ダイセキ",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VQYQ",
+        "submitDateTime": "2025-05-23 09:00",
+        "filerName": "ＳＢＩアセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "030"
       },
       {
-        "docID": "S100VRDT",
-        "submitDateTime": "2025-05-22 09:03",
-        "filerName": "楽天投信投資顧問株式会社",
+        "docID": "S100VSE1",
+        "submitDateTime": "2025-05-23 09:01",
+        "filerName": "株式会社エストラスト",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VNHQ",
+        "submitDateTime": "2025-05-23 09:01",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VS23",
+        "submitDateTime": "2025-05-23 09:01",
+        "filerName": "Ｇｌｏｂａｌ　Ｘ　Ｊａｐａｎ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VRLR",
+        "submitDateTime": "2025-05-23 09:01",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VQLU",
+        "submitDateTime": "2025-05-23 09:01",
+        "filerName": "ＢＮＰパリバ・アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VLZT",
+        "submitDateTime": "2025-05-23 09:01",
+        "filerName": "野村アセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "040"
       },
       {
-        "docID": "S100VRSM",
-        "submitDateTime": "2025-05-22 09:03",
-        "filerName": "明治安田アセットマネジメント株式会社",
+        "docID": "S100VMIL",
+        "submitDateTime": "2025-05-23 09:02",
+        "filerName": "アムンディ・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VSE2",
+        "submitDateTime": "2025-05-23 09:02",
+        "filerName": "株式会社エストラスト",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VRMW",
+        "submitDateTime": "2025-05-23 09:02",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VOVT",
+        "submitDateTime": "2025-05-23 09:02",
+        "filerName": "Ｔ＆Ｄアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VR1I",
+        "submitDateTime": "2025-05-23 09:02",
+        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VQLG",
-        "submitDateTime": "2025-05-22 09:03",
+        "docID": "S100VS97",
+        "submitDateTime": "2025-05-23 09:02",
+        "filerName": "株式会社ライフフーズ",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRLE",
+        "submitDateTime": "2025-05-23 09:02",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VJSP",
+        "submitDateTime": "2025-05-23 09:02",
+        "filerName": "野村アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VOVU",
+        "submitDateTime": "2025-05-23 09:03",
+        "filerName": "Ｔ＆Ｄアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRLO",
+        "submitDateTime": "2025-05-23 09:03",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRM2",
+        "submitDateTime": "2025-05-23 09:03",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT4N",
+        "submitDateTime": "2025-05-23 09:03",
+        "filerName": "株式会社有沢製作所",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VIEZ",
+        "submitDateTime": "2025-05-23 09:03",
+        "filerName": "ＵＢＳアセット・マネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VOTW",
+        "submitDateTime": "2025-05-23 09:03",
+        "filerName": "ＳＯＭＰＯアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VOZN",
+        "submitDateTime": "2025-05-23 09:03",
+        "filerName": "カレラアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VNHP",
+        "submitDateTime": "2025-05-23 09:03",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRLD",
+        "submitDateTime": "2025-05-23 09:03",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VOVG",
+        "submitDateTime": "2025-05-23 09:03",
+        "filerName": "Ｔ＆Ｄアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VIF3",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "ＵＢＳアセット・マネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VS9I",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "株式会社ライフフーズ",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VOVH",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "Ｔ＆Ｄアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRLY",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VOZO",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "カレラアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "040"
+      },
+      {
+        "docID": "S100VT20",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "株式会社あかつき本社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VLYX",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "明治安田アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "160"
+      },
+      {
+        "docID": "S100VRNI",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRJ0",
+        "submitDateTime": "2025-05-23 09:04",
         "filerName": "大和アセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VOMZ",
-        "submitDateTime": "2025-05-22 09:03",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
+        "docID": "S100VRMZ",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "120"
       },
       {
-        "docID": "S100VQ4H",
-        "submitDateTime": "2025-05-22 09:03",
-        "filerName": "野村アセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VPA3",
-        "submitDateTime": "2025-05-22 09:03",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
+        "docID": "S100VMJ4",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "アムンディ・ジャパン株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "120"
       },
       {
-        "docID": "S100VQZA",
-        "submitDateTime": "2025-05-22 09:03",
-        "filerName": "野村アセットマネジメント株式会社",
+        "docID": "S100VOZP",
+        "submitDateTime": "2025-05-23 09:04",
+        "filerName": "カレラアセットマネジメント株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "180"
+        "docTypeCode": "120"
       },
       {
-        "docID": "S100VS16",
-        "submitDateTime": "2025-05-22 09:04",
-        "filerName": "インベスコ・アセット・マネジメント株式会社",
+        "docID": "S100VIF6",
+        "submitDateTime": "2025-05-23 09:05",
+        "filerName": "ＵＢＳアセット・マネジメント株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "180"
+        "docTypeCode": "120"
       },
       {
-        "docID": "S100VRPF",
-        "submitDateTime": "2025-05-22 09:04",
-        "filerName": "フィデリティ投信株式会社",
+        "docID": "S100VNKB",
+        "submitDateTime": "2025-05-23 09:05",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRNL",
+        "submitDateTime": "2025-05-23 09:05",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VF64",
+        "submitDateTime": "2025-05-23 09:05",
+        "filerName": "三井住友トラスト・アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VS9O",
+        "submitDateTime": "2025-05-23 09:05",
+        "filerName": "株式会社ライフフーズ",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VOZQ",
+        "submitDateTime": "2025-05-23 09:05",
+        "filerName": "カレラアセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "040"
       },
       {
-        "docID": "S100VSMN",
-        "submitDateTime": "2025-05-22 09:04",
-        "filerName": "日本パーカライジング株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VOMV",
-        "submitDateTime": "2025-05-22 09:04",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
+        "docID": "S100VIF8",
+        "submitDateTime": "2025-05-23 09:05",
+        "filerName": "ＵＢＳアセット・マネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "030"
       },
       {
-        "docID": "S100VQZB",
-        "submitDateTime": "2025-05-22 09:05",
+        "docID": "S100VOTS",
+        "submitDateTime": "2025-05-23 09:06",
+        "filerName": "ＳＯＭＰＯアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VSFL",
+        "submitDateTime": "2025-05-23 09:06",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VOZL",
+        "submitDateTime": "2025-05-23 09:06",
+        "filerName": "カレラアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VIFB",
+        "submitDateTime": "2025-05-23 09:06",
+        "filerName": "ＵＢＳアセット・マネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VNMX",
+        "submitDateTime": "2025-05-23 09:06",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRL0",
+        "submitDateTime": "2025-05-23 09:06",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRN0",
+        "submitDateTime": "2025-05-23 09:06",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VNHG",
+        "submitDateTime": "2025-05-23 09:06",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VNKE",
+        "submitDateTime": "2025-05-23 09:06",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "040"
+      },
+      {
+        "docID": "S100VOZM",
+        "submitDateTime": "2025-05-23 09:07",
+        "filerName": "カレラアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRMB",
+        "submitDateTime": "2025-05-23 09:07",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSFN",
+        "submitDateTime": "2025-05-23 09:07",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSX4",
+        "submitDateTime": "2025-05-23 09:07",
+        "filerName": "大同工業株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VRPC",
+        "submitDateTime": "2025-05-23 09:07",
         "filerName": "野村アセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VPA4",
-        "submitDateTime": "2025-05-22 09:05",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
+        "docID": "S100VIFD",
+        "submitDateTime": "2025-05-23 09:07",
+        "filerName": "ＵＢＳアセット・マネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "030"
       },
       {
-        "docID": "S100VRDO",
-        "submitDateTime": "2025-05-22 09:05",
-        "filerName": "アライアンス・バーンスタイン株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VKLA",
-        "submitDateTime": "2025-05-22 09:05",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VQ4J",
-        "submitDateTime": "2025-05-22 09:06",
-        "filerName": "野村アセットマネジメント株式会社",
+        "docID": "S100VSFO",
+        "submitDateTime": "2025-05-23 09:07",
+        "filerName": "ニッセイアセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VKLB",
-        "submitDateTime": "2025-05-22 09:06",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
+        "docID": "S100VT2R",
+        "submitDateTime": "",
+        "filerName": "",
+        "xbrlFlag": "0",
+        "docTypeCode": ""
       },
       {
-        "docID": "S100VPC6",
-        "submitDateTime": "2025-05-22 09:06",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
+        "docID": "S100VRPY",
+        "submitDateTime": "2025-05-23 09:07",
+        "filerName": "カレラアセットマネジメント株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "120"
+        "docTypeCode": "180"
       },
       {
-        "docID": "S100VRVB",
-        "submitDateTime": "2025-05-22 09:06",
+        "docID": "S100VM0M",
+        "submitDateTime": "2025-05-23 09:07",
         "filerName": "しんきんアセットマネジメント投信株式会社",
         "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSFP",
+        "submitDateTime": "2025-05-23 09:08",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VQ4M",
-        "submitDateTime": "2025-05-22 09:07",
+        "docID": "S100VIFH",
+        "submitDateTime": "2025-05-23 09:08",
+        "filerName": "ＵＢＳアセット・マネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRPZ",
+        "submitDateTime": "2025-05-23 09:08",
+        "filerName": "カレラアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VRM9",
+        "submitDateTime": "2025-05-23 09:08",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VE3Q",
+        "submitDateTime": "2025-05-23 09:08",
+        "filerName": "ＳＢＩ岡三アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VOLR",
+        "submitDateTime": "2025-05-23 09:08",
+        "filerName": "農林中金全共連アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VSFQ",
+        "submitDateTime": "2025-05-23 09:08",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VNMY",
+        "submitDateTime": "2025-05-23 09:08",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSFR",
+        "submitDateTime": "2025-05-23 09:08",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VIFJ",
+        "submitDateTime": "2025-05-23 09:08",
+        "filerName": "ＵＢＳアセット・マネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VOZ4",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "アムンディ・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VKW0",
+        "submitDateTime": "2025-05-23 09:09",
         "filerName": "野村アセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VP2U",
-        "submitDateTime": "2025-05-22 09:07",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VPC3",
-        "submitDateTime": "2025-05-22 09:07",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VNMI",
-        "submitDateTime": "2025-05-22 09:07",
-        "filerName": "ＳＢＩアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VP2S",
-        "submitDateTime": "2025-05-22 09:08",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VMBQ",
-        "submitDateTime": "2025-05-22 09:09",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VQZD",
-        "submitDateTime": "2025-05-22 09:09",
-        "filerName": "野村アセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VOJW",
-        "submitDateTime": "2025-05-22 09:09",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VSHX",
-        "submitDateTime": "2025-05-22 09:10",
-        "filerName": "農林中央金庫",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSFF",
-        "submitDateTime": "2025-05-22 09:10",
-        "filerName": "ＪＰモルガン・アセット・マネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VMBP",
-        "submitDateTime": "2025-05-22 09:10",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VOJV",
-        "submitDateTime": "2025-05-22 09:10",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VSFG",
-        "submitDateTime": "2025-05-22 09:10",
-        "filerName": "ＪＰモルガン・アセット・マネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VOKU",
-        "submitDateTime": "2025-05-22 09:11",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VPAM",
-        "submitDateTime": "2025-05-22 09:11",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VOKR",
-        "submitDateTime": "2025-05-22 09:12",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VPAL",
-        "submitDateTime": "2025-05-22 09:12",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VP9D",
-        "submitDateTime": "2025-05-22 09:14",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "160"
       },
       {
-        "docID": "S100VP9F",
-        "submitDateTime": "2025-05-22 09:15",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
+        "docID": "S100VF62",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "三井住友トラスト・アセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "030"
       },
       {
-        "docID": "S100VRUA",
-        "submitDateTime": "2025-05-22 09:19",
-        "filerName": "フィデリティ投信株式会社",
+        "docID": "S100VOLT",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "農林中金全共連アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VBZC",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "ＳＢＩ岡三アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VJSR",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "野村アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "040"
+      },
+      {
+        "docID": "S100VSFS",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "ニッセイアセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VRUC",
-        "submitDateTime": "2025-05-22 09:20",
-        "filerName": "フィデリティ投信株式会社",
+        "docID": "S100VRKZ",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VMKE",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "アムンディ・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VLYT",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "明治安田アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VSFT",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "ニッセイアセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VRUI",
-        "submitDateTime": "2025-05-22 09:21",
-        "filerName": "フィデリティ投信株式会社",
+        "docID": "S100VQO2",
+        "submitDateTime": "2025-05-23 09:09",
+        "filerName": "ブラックロック・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VT1R",
+        "submitDateTime": "2025-05-23 09:10",
+        "filerName": "池原　諒平",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VOZ5",
+        "submitDateTime": "2025-05-23 09:10",
+        "filerName": "アムンディ・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VNHH",
+        "submitDateTime": "2025-05-23 09:10",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VSKV",
+        "submitDateTime": "2025-05-23 09:10",
+        "filerName": "株式会社リヒトラブ",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VIDJ",
+        "submitDateTime": "2025-05-23 09:10",
+        "filerName": "バーテックス・インベストメント・ソリューションズ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VKW2",
+        "submitDateTime": "2025-05-23 09:11",
+        "filerName": "野村アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "040"
+      },
+      {
+        "docID": "S100VRM7",
+        "submitDateTime": "2025-05-23 09:11",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRLU",
+        "submitDateTime": "2025-05-23 09:11",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VIDN",
+        "submitDateTime": "2025-05-23 09:11",
+        "filerName": "バーテックス・インベストメント・ソリューションズ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRV7",
+        "submitDateTime": "2025-05-23 09:11",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSL4",
+        "submitDateTime": "2025-05-23 09:12",
+        "filerName": "株式会社リヒトラブ",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT15",
+        "submitDateTime": "2025-05-23 09:12",
+        "filerName": "カレラアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRLT",
+        "submitDateTime": "2025-05-23 09:12",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRVK",
+        "submitDateTime": "2025-05-23 09:12",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRM4",
+        "submitDateTime": "2025-05-23 09:13",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VQM8",
+        "submitDateTime": "2025-05-23 09:13",
+        "filerName": "楽天投信投資顧問株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VRUL",
-        "submitDateTime": "2025-05-22 09:22",
-        "filerName": "フィデリティ投信株式会社",
+        "docID": "S100VF68",
+        "submitDateTime": "2025-05-23 09:13",
+        "filerName": "三井住友トラスト・アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VCAH",
+        "submitDateTime": "2025-05-23 09:14",
+        "filerName": "ＳＢＩ岡三アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSL7",
+        "submitDateTime": "2025-05-23 09:14",
+        "filerName": "株式会社リヒトラブ",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT4X",
+        "submitDateTime": "2025-05-23 09:14",
+        "filerName": "株式会社エストラスト",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VRSE",
-        "submitDateTime": "2025-05-22 09:23",
+        "docID": "S100VQLX",
+        "submitDateTime": "2025-05-23 09:14",
+        "filerName": "楽天投信投資顧問株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VE3P",
+        "submitDateTime": "2025-05-23 09:14",
+        "filerName": "ＳＢＩ岡三アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VBZD",
+        "submitDateTime": "2025-05-23 09:14",
+        "filerName": "ＳＢＩ岡三アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VM0V",
+        "submitDateTime": "2025-05-23 09:14",
+        "filerName": "しんきんアセットマネジメント投信株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VT4M",
+        "submitDateTime": "2025-05-23 09:15",
+        "filerName": "株式会社乃村工藝社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VQO6",
+        "submitDateTime": "2025-05-23 09:15",
+        "filerName": "ブラックロック・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VF66",
+        "submitDateTime": "2025-05-23 09:15",
+        "filerName": "三井住友トラスト・アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRAU",
+        "submitDateTime": "2025-05-23 09:17",
+        "filerName": "ブラックロック・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VCAI",
+        "submitDateTime": "2025-05-23 09:18",
+        "filerName": "ＳＢＩ岡三アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRAV",
+        "submitDateTime": "2025-05-23 09:20",
+        "filerName": "ブラックロック・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT51",
+        "submitDateTime": "2025-05-23 09:20",
+        "filerName": "マックスバリュ東海株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VL7Z",
+        "submitDateTime": "2025-05-23 09:20",
         "filerName": "ＨＳＢＣアセットマネジメント株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "180"
+        "docTypeCode": "160"
       },
       {
-        "docID": "S100VRSF",
-        "submitDateTime": "2025-05-22 09:27",
-        "filerName": "ＨＳＢＣアセットマネジメント株式会社",
+        "docID": "S100VRXX",
+        "submitDateTime": "2025-05-23 09:21",
+        "filerName": "ピクテ・ジャパン株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VRSG",
-        "submitDateTime": "2025-05-22 09:31",
-        "filerName": "ＨＳＢＣアセットマネジメント株式会社",
+        "docID": "S100VOA7",
+        "submitDateTime": "2025-05-23 09:21",
+        "filerName": "農林中金全共連アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRAM",
+        "submitDateTime": "2025-05-23 09:22",
+        "filerName": "ブラックロック・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VOA9",
+        "submitDateTime": "2025-05-23 09:23",
+        "filerName": "農林中金全共連アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRXZ",
+        "submitDateTime": "2025-05-23 09:23",
+        "filerName": "ピクテ・ジャパン株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VRSH",
-        "submitDateTime": "2025-05-22 09:34",
-        "filerName": "ＨＳＢＣアセットマネジメント株式会社",
+        "docID": "S100VRKQ",
+        "submitDateTime": "2025-05-23 09:23",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT4V",
+        "submitDateTime": "2025-05-23 09:23",
+        "filerName": "京田　諭",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VRKP",
+        "submitDateTime": "2025-05-23 09:24",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRAP",
+        "submitDateTime": "2025-05-23 09:25",
+        "filerName": "ブラックロック・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRQE",
+        "submitDateTime": "2025-05-23 09:26",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT55",
+        "submitDateTime": "2025-05-23 09:26",
+        "filerName": "ティー・ロウ・プライス・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "160"
+      },
+      {
+        "docID": "S100VRQL",
+        "submitDateTime": "2025-05-23 09:27",
+        "filerName": "アセットマネジメントＯｎｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VR4Q",
+        "submitDateTime": "2025-05-23 09:29",
+        "filerName": "ブラックロック・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VQ2H",
+        "submitDateTime": "2025-05-23 09:29",
+        "filerName": "ティー・ロウ・プライス・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VR5B",
+        "submitDateTime": "2025-05-23 09:30",
+        "filerName": "ブラックロック・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT5I",
+        "submitDateTime": "2025-05-23 09:31",
+        "filerName": "Ｕｎｉｐｏｓ株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VSIH",
-        "submitDateTime": "2025-05-22 09:46",
-        "filerName": "ＦＭＲ　ＬＬＣ",
+        "docID": "S100VR5K",
+        "submitDateTime": "2025-05-23 09:32",
+        "filerName": "ブラックロック・ジャパン株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "350"
+        "docTypeCode": "030"
       },
       {
-        "docID": "S100VSII",
-        "submitDateTime": "2025-05-22 09:47",
-        "filerName": "ＦＭＲ　ＬＬＣ",
+        "docID": "S100VQ5L",
+        "submitDateTime": "2025-05-23 09:32",
+        "filerName": "ティー・ロウ・プライス・ジャパン株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "350"
+        "docTypeCode": "120"
       },
       {
-        "docID": "S100VSIJ",
-        "submitDateTime": "2025-05-22 09:50",
-        "filerName": "ＦＭＲ　ＬＬＣ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSIK",
-        "submitDateTime": "2025-05-22 09:51",
-        "filerName": "ＦＭＲ　ＬＬＣ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VS8F",
-        "submitDateTime": "2025-05-22 09:52",
-        "filerName": "ＦＭＲ　ＬＬＣ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VS8G",
-        "submitDateTime": "2025-05-22 09:53",
-        "filerName": "ＦＭＲ　ＬＬＣ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VS8H",
-        "submitDateTime": "2025-05-22 09:54",
-        "filerName": "ＦＭＲ　ＬＬＣ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VS8I",
-        "submitDateTime": "2025-05-22 09:55",
-        "filerName": "ＦＭＲ　ＬＬＣ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VS8J",
-        "submitDateTime": "2025-05-22 09:56",
-        "filerName": "ＦＭＲ　ＬＬＣ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSPC",
-        "submitDateTime": "2025-05-22 09:57",
-        "filerName": "日本調剤株式会社",
+        "docID": "S100VT53",
+        "submitDateTime": "2025-05-23 09:34",
+        "filerName": "株式会社ベルク",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VSA8",
-        "submitDateTime": "2025-05-22 09:58",
-        "filerName": "ＦＭＲ　ＬＬＣ",
+        "docID": "S100VSIX",
+        "submitDateTime": "2025-05-23 09:34",
+        "filerName": "三井住友トラスト・アセットマネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VSA9",
-        "submitDateTime": "2025-05-22 09:59",
-        "filerName": "ＦＭＲ　ＬＬＣ",
+        "docID": "S100VR61",
+        "submitDateTime": "2025-05-23 09:34",
+        "filerName": "ブラックロック・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VQ5V",
+        "submitDateTime": "2025-05-23 09:35",
+        "filerName": "ティー・ロウ・プライス・ジャパン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRFD",
+        "submitDateTime": "2025-05-23 09:38",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VKM3",
+        "submitDateTime": "2025-05-23 09:38",
+        "filerName": "朝日ライフ　アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRV8",
+        "submitDateTime": "2025-05-23 09:41",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRV9",
+        "submitDateTime": "2025-05-23 09:42",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VRFE",
+        "submitDateTime": "2025-05-23 09:42",
+        "filerName": "ニッセイアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VKML",
+        "submitDateTime": "2025-05-23 09:42",
+        "filerName": "朝日ライフ　アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VT4Y",
+        "submitDateTime": "2025-05-23 09:44",
+        "filerName": "株式会社エーアイテイー",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSOQ",
+        "submitDateTime": "2025-05-23 09:47",
+        "filerName": "株式会社カルラ",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VNN7",
+        "submitDateTime": "2025-05-23 09:47",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSPW",
+        "submitDateTime": "2025-05-23 09:48",
+        "filerName": "株式会社カルラ",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VNN8",
+        "submitDateTime": "2025-05-23 09:48",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VSPS",
+        "submitDateTime": "2025-05-23 09:48",
+        "filerName": "株式会社カルラ",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VNN5",
+        "submitDateTime": "2025-05-23 09:49",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VNN6",
+        "submitDateTime": "2025-05-23 09:49",
+        "filerName": "三菱ＵＦＪアセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VT5Z",
+        "submitDateTime": "2025-05-23 09:50",
+        "filerName": "楽天証券株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VSMG",
-        "submitDateTime": "2025-05-22 10:00",
-        "filerName": "東京電力パワーグリッド株式会社",
+        "docID": "S100VQWE",
+        "submitDateTime": "2025-05-23 09:51",
+        "filerName": "朝日ライフ　アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VQWG",
+        "submitDateTime": "2025-05-23 09:54",
+        "filerName": "朝日ライフ　アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VT63",
+        "submitDateTime": "2025-05-23 09:54",
+        "filerName": "楽天証券株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VSE6",
+        "submitDateTime": "2025-05-23 09:55",
+        "filerName": "株式会社近鉄百貨店",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSE7",
+        "submitDateTime": "2025-05-23 09:56",
+        "filerName": "株式会社近鉄百貨店",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VSM4",
+        "submitDateTime": "2025-05-23 09:57",
+        "filerName": "株式会社近鉄百貨店",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VQW6",
+        "submitDateTime": "2025-05-23 09:58",
+        "filerName": "朝日ライフ　アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSUP",
+        "submitDateTime": "2025-05-23 09:59",
+        "filerName": "株式会社髙島屋",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSJP",
+        "submitDateTime": "2025-05-23 09:59",
+        "filerName": "ＢＲＩＡＲＷＯＯＤ　ＣＡＰＩＴＡＬ　ＰＡＲＴＮＥＲＳ　ＬＰ",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VSOH",
+        "submitDateTime": "2025-05-23 10:00",
+        "filerName": "中国電力株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "100"
       },
       {
-        "docID": "S100VSAB",
-        "submitDateTime": "2025-05-22 10:00",
-        "filerName": "ＦＭＲ　ＬＬＣ",
+        "docID": "S100VT65",
+        "submitDateTime": "2025-05-23 10:00",
+        "filerName": "楽天証券株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VSAC",
-        "submitDateTime": "2025-05-22 10:01",
-        "filerName": "ＦＭＲ　ＬＬＣ",
+        "docID": "S100VSVQ",
+        "submitDateTime": "2025-05-23 10:00",
+        "filerName": "株式会社髙島屋",
+        "xbrlFlag": "0",
+        "docTypeCode": "090"
+      },
+      {
+        "docID": "S100VSQK",
+        "submitDateTime": "",
+        "filerName": "",
+        "xbrlFlag": "0",
+        "docTypeCode": ""
+      },
+      {
+        "docID": "S100VT1A",
+        "submitDateTime": "2025-05-23 10:00",
+        "filerName": "株式会社吉野家ホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VQW9",
+        "submitDateTime": "2025-05-23 10:01",
+        "filerName": "朝日ライフ　アセットマネジメント株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VT1E",
+        "submitDateTime": "2025-05-23 10:01",
+        "filerName": "株式会社吉野家ホールディングス",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VSLV",
+        "submitDateTime": "2025-05-23 10:01",
+        "filerName": "クレディ・アグリコル・コーポレート・アンド・インベストメント・バンク",
+        "xbrlFlag": "0",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT1F",
+        "submitDateTime": "2025-05-23 10:02",
+        "filerName": "株式会社吉野家ホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VSZN",
+        "submitDateTime": "2025-05-23 10:04",
+        "filerName": "株式会社電通グループ",
+        "xbrlFlag": "1",
+        "docTypeCode": "360"
+      },
+      {
+        "docID": "S100VSLS",
+        "submitDateTime": "2025-05-23 10:04",
+        "filerName": "ジンマー・バイオメット・ホールディングス・インク",
+        "xbrlFlag": "0",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VT68",
+        "submitDateTime": "2025-05-23 10:04",
+        "filerName": "株式会社イオンファンタジー",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSAX",
+        "submitDateTime": "",
+        "filerName": "",
+        "xbrlFlag": "0",
+        "docTypeCode": ""
+      },
+      {
+        "docID": "S100VSMY",
+        "submitDateTime": "2025-05-23 10:10",
+        "filerName": "野崎印刷紙業株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VT6A",
+        "submitDateTime": "2025-05-23 10:13",
+        "filerName": "イオンモール株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT6D",
+        "submitDateTime": "2025-05-23 10:15",
+        "filerName": "イオンモール株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT6F",
+        "submitDateTime": "2025-05-23 10:16",
+        "filerName": "イオンモール株式会社",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VRXF",
+        "submitDateTime": "2025-05-23 10:16",
+        "filerName": "株式会社エコス",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSNI",
+        "submitDateTime": "2025-05-23 10:18",
+        "filerName": "九州電力株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "100"
+      },
+      {
+        "docID": "S100VS04",
+        "submitDateTime": "2025-05-23 10:18",
+        "filerName": "株式会社エコス",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VS0C",
+        "submitDateTime": "2025-05-23 10:20",
+        "filerName": "株式会社エコス",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT35",
+        "submitDateTime": "2025-05-23 10:24",
+        "filerName": "株式会社ココペリ",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSAG",
+        "submitDateTime": "2025-05-23 10:31",
+        "filerName": "東京地下鉄株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "100"
+      },
+      {
+        "docID": "S100VS3Y",
+        "submitDateTime": "2025-05-23 10:31",
+        "filerName": "髙橋　博之",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VOJ8",
-        "submitDateTime": "2025-05-22 10:02",
+        "docID": "S100VT32",
+        "submitDateTime": "2025-05-23 10:31",
+        "filerName": "株式会社テンポスホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VR5U",
+        "submitDateTime": "2025-05-23 10:34",
+        "filerName": "株式会社マルゼン",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT6H",
+        "submitDateTime": "2025-05-23 10:45",
+        "filerName": "木下　昭彦",
+        "xbrlFlag": "1",
+        "docTypeCode": "360"
+      },
+      {
+        "docID": "S100VT6P",
+        "submitDateTime": "",
+        "filerName": "",
+        "xbrlFlag": "0",
+        "docTypeCode": ""
+      },
+      {
+        "docID": "S100VT6S",
+        "submitDateTime": "2025-05-23 10:56",
+        "filerName": "サントリーホールディングス株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "100"
+      },
+      {
+        "docID": "S100VT33",
+        "submitDateTime": "2025-05-23 10:59",
+        "filerName": "株式会社ランド",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT6U",
+        "submitDateTime": "2025-05-23 10:59",
+        "filerName": "株式会社ＮａＩＴＯ",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSXW",
+        "submitDateTime": "2025-05-23 11:00",
+        "filerName": "株式会社エスティオ",
+        "xbrlFlag": "0",
+        "docTypeCode": "200"
+      },
+      {
+        "docID": "S100VT38",
+        "submitDateTime": "2025-05-23 11:00",
+        "filerName": "株式会社ランド",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT39",
+        "submitDateTime": "2025-05-23 11:01",
+        "filerName": "株式会社ランド",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT5R",
+        "submitDateTime": "2025-05-23 11:03",
         "filerName": "モルガン・スタンレー",
         "xbrlFlag": "0",
         "docTypeCode": "090"
       },
       {
-        "docID": "S100VQ8R",
-        "submitDateTime": "2025-05-22 10:02",
-        "filerName": "笠原　健治",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VRXL",
-        "submitDateTime": "2025-05-22 10:05",
-        "filerName": "株式会社エーアイテイー",
+        "docID": "S100VSX0",
+        "submitDateTime": "2025-05-23 11:06",
+        "filerName": "オリックス不動産投資法人",
         "xbrlFlag": "1",
         "docTypeCode": "120"
       },
       {
-        "docID": "S100VRXN",
-        "submitDateTime": "2025-05-22 10:07",
-        "filerName": "株式会社エーアイテイー",
+        "docID": "S100VT19",
+        "submitDateTime": "2025-05-23 11:10",
+        "filerName": "わらべや日洋ホールディングス株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "235"
+        "docTypeCode": "120"
       },
       {
-        "docID": "S100VRXM",
-        "submitDateTime": "2025-05-22 10:08",
-        "filerName": "株式会社エーアイテイー",
-        "xbrlFlag": "0",
-        "docTypeCode": "135"
-      },
-      {
-        "docID": "S100VSEK",
-        "submitDateTime": "2025-05-22 10:11",
-        "filerName": "株式会社みずほ銀行",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSEO",
-        "submitDateTime": "2025-05-22 10:11",
-        "filerName": "株式会社みずほ銀行",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSEM",
-        "submitDateTime": "2025-05-22 10:11",
-        "filerName": "株式会社みずほ銀行",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSEP",
-        "submitDateTime": "2025-05-22 10:11",
-        "filerName": "株式会社みずほ銀行",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSEL",
-        "submitDateTime": "2025-05-22 10:11",
-        "filerName": "株式会社みずほ銀行",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSEN",
-        "submitDateTime": "2025-05-22 10:11",
-        "filerName": "株式会社みずほ銀行",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSER",
-        "submitDateTime": "2025-05-22 10:13",
-        "filerName": "みずほ証券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSEV",
-        "submitDateTime": "2025-05-22 10:13",
-        "filerName": "みずほ証券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSET",
-        "submitDateTime": "2025-05-22 10:13",
-        "filerName": "みずほ証券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSES",
-        "submitDateTime": "2025-05-22 10:13",
-        "filerName": "みずほ証券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSEU",
-        "submitDateTime": "2025-05-22 10:13",
-        "filerName": "みずほ証券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSPV",
-        "submitDateTime": "",
-        "filerName": "",
-        "xbrlFlag": "0",
-        "docTypeCode": ""
-      },
-      {
-        "docID": "S100VSF4",
-        "submitDateTime": "2025-05-22 10:15",
-        "filerName": "みずほ信託銀行株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSF6",
-        "submitDateTime": "2025-05-22 10:16",
-        "filerName": "アセットマネジメントＯｎｅ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSF8",
-        "submitDateTime": "2025-05-22 10:16",
-        "filerName": "アセットマネジメントＯｎｅ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSF7",
-        "submitDateTime": "2025-05-22 10:16",
-        "filerName": "アセットマネジメントＯｎｅ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSF9",
-        "submitDateTime": "2025-05-22 10:16",
-        "filerName": "アセットマネジメントＯｎｅ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSPL",
-        "submitDateTime": "2025-05-22 10:17",
-        "filerName": "ダブル・スコープ株式会社",
+        "docID": "S100VRFZ",
+        "submitDateTime": "2025-05-23 11:11",
+        "filerName": "ＪＰモルガン・アセット・マネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "030"
       },
       {
-        "docID": "S100VSPD",
-        "submitDateTime": "2025-05-22 10:20",
-        "filerName": "イオン九州株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VSPH",
-        "submitDateTime": "2025-05-22 10:23",
-        "filerName": "イオン九州株式会社",
-        "xbrlFlag": "0",
-        "docTypeCode": "135"
-      },
-      {
-        "docID": "S100VSPF",
-        "submitDateTime": "2025-05-22 10:24",
-        "filerName": "イオン九州株式会社",
+        "docID": "S100VT1P",
+        "submitDateTime": "2025-05-23 11:11",
+        "filerName": "わらべや日洋ホールディングス株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "235"
       },
       {
-        "docID": "S100VSQY",
-        "submitDateTime": "2025-05-22 10:30",
-        "filerName": "株式会社イオンファンタジー",
+        "docID": "S100VRFX",
+        "submitDateTime": "2025-05-23 11:12",
+        "filerName": "ＪＰモルガン・アセット・マネジメント株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "120"
       },
       {
-        "docID": "S100VSRX",
-        "submitDateTime": "2025-05-22 10:34",
-        "filerName": "イオン九州株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSRZ",
-        "submitDateTime": "2025-05-22 10:36",
-        "filerName": "株式会社イオンファンタジー",
-        "xbrlFlag": "1",
-        "docTypeCode": "235"
-      },
-      {
-        "docID": "S100VRYW",
-        "submitDateTime": "2025-05-22 10:40",
-        "filerName": "キャピタル・リサーチ・アンド・マネージメント・カンパニー",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSSF",
-        "submitDateTime": "2025-05-22 10:40",
-        "filerName": "株式会社イオンファンタジー",
+        "docID": "S100VT1U",
+        "submitDateTime": "2025-05-23 11:12",
+        "filerName": "わらべや日洋ホールディングス株式会社",
         "xbrlFlag": "0",
         "docTypeCode": "135"
       },
       {
-        "docID": "S100VR5N",
-        "submitDateTime": "2025-05-22 10:48",
-        "filerName": "株式会社電通グループ",
+        "docID": "S100VT73",
+        "submitDateTime": "2025-05-23 11:13",
+        "filerName": "御調観光開発株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "350"
+        "docTypeCode": "160"
       },
       {
-        "docID": "S100VSO3",
-        "submitDateTime": "2025-05-22 10:49",
-        "filerName": "Ｊ．フロント　リテイリング株式会社",
+        "docID": "S100VSY0",
+        "submitDateTime": "2025-05-23 11:14",
+        "filerName": "三井不動産株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "100"
       },
       {
-        "docID": "S100VSS5",
-        "submitDateTime": "2025-05-22 10:50",
-        "filerName": "積水化成品工業株式会社",
+        "docID": "S100VSX7",
+        "submitDateTime": "2025-05-23 11:21",
+        "filerName": "有限会社フクジュコーポレーション",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VQBL",
+        "submitDateTime": "2025-05-23 11:32",
+        "filerName": "トヨタ自動車株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT7A",
+        "submitDateTime": "2025-05-23 11:33",
+        "filerName": "株式会社カオナビ",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VSST",
-        "submitDateTime": "2025-05-22 10:58",
-        "filerName": "大塚ホールディングス株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "100"
-      },
-      {
-        "docID": "S100VSTE",
-        "submitDateTime": "2025-05-22 10:59",
-        "filerName": "株式会社ディー・エル・イー",
+        "docID": "S100VT64",
+        "submitDateTime": "2025-05-23 11:35",
+        "filerName": "シルチェスター・インターナショナル・インベスターズ・エルエルピー",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VSTQ",
-        "submitDateTime": "2025-05-22 11:00",
-        "filerName": "株式会社ディー・エル・イー",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSQB",
-        "submitDateTime": "2025-05-22 11:01",
-        "filerName": "株式会社タカキュー",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VSQT",
-        "submitDateTime": "2025-05-22 11:02",
-        "filerName": "株式会社タカキュー",
-        "xbrlFlag": "1",
-        "docTypeCode": "235"
-      },
-      {
-        "docID": "S100VSR0",
-        "submitDateTime": "2025-05-22 11:03",
-        "filerName": "株式会社タカキュー",
-        "xbrlFlag": "0",
-        "docTypeCode": "135"
-      },
-      {
-        "docID": "S100VSPI",
-        "submitDateTime": "2025-05-22 11:10",
-        "filerName": "東京海上ホールディングス株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSN5",
-        "submitDateTime": "2025-05-22 11:11",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSN3",
-        "submitDateTime": "2025-05-22 11:13",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSN2",
-        "submitDateTime": "2025-05-22 11:15",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSLB",
-        "submitDateTime": "",
-        "filerName": "",
-        "xbrlFlag": "0",
-        "docTypeCode": ""
-      },
-      {
-        "docID": "S100VSN1",
-        "submitDateTime": "2025-05-22 11:18",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSTM",
-        "submitDateTime": "2025-05-22 11:19",
-        "filerName": "ＣＡＮＴＯＲ　ＦＩＴＺＧＥＲＡＬＤ　ＥＵＲＯＰＥ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSNZ",
-        "submitDateTime": "2025-05-22 11:26",
-        "filerName": "Ｅｖｏ　Ｆｕｎｄ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSMX",
-        "submitDateTime": "2025-05-22 11:26",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSN0",
-        "submitDateTime": "2025-05-22 11:29",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSD4",
-        "submitDateTime": "2025-05-22 11:31",
-        "filerName": "ＳＭＢＣ日興証券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSD2",
-        "submitDateTime": "2025-05-22 11:31",
-        "filerName": "ＳＭＢＣ日興証券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSD6",
-        "submitDateTime": "2025-05-22 11:31",
-        "filerName": "ＳＭＢＣ日興証券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSD3",
-        "submitDateTime": "2025-05-22 11:31",
-        "filerName": "ＳＭＢＣ日興証券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSD5",
-        "submitDateTime": "2025-05-22 11:31",
-        "filerName": "ＳＭＢＣ日興証券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSMK",
-        "submitDateTime": "2025-05-22 11:32",
-        "filerName": "ソシエテ・ジェネラル",
-        "xbrlFlag": "0",
-        "docTypeCode": "100"
-      },
-      {
-        "docID": "S100VSML",
-        "submitDateTime": "2025-05-22 11:33",
-        "filerName": "野村アセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSG9",
-        "submitDateTime": "2025-05-22 11:34",
-        "filerName": "ＭＩＲＩ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　ＬＬＣ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSP2",
-        "submitDateTime": "2025-05-22 11:39",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSOW",
-        "submitDateTime": "2025-05-22 11:39",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSPB",
-        "submitDateTime": "2025-05-22 11:39",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSW9",
-        "submitDateTime": "2025-05-22 11:39",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSP8",
-        "submitDateTime": "2025-05-22 11:39",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSQH",
-        "submitDateTime": "2025-05-22 11:39",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSWG",
-        "submitDateTime": "2025-05-22 11:46",
-        "filerName": "野村アセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSWA",
-        "submitDateTime": "2025-05-22 11:48",
-        "filerName": "株式会社メタルアート",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSNT",
-        "submitDateTime": "2025-05-22 11:52",
-        "filerName": "Ｅｖｏ　Ｆｕｎｄ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSWL",
-        "submitDateTime": "2025-05-22 11:54",
-        "filerName": "株式会社グリーン",
-        "xbrlFlag": "0",
-        "docTypeCode": "210"
-      },
-      {
-        "docID": "S100VSO2",
-        "submitDateTime": "2025-05-22 11:55",
-        "filerName": "Ｅｖｏ　Ｆｕｎｄ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSWO",
-        "submitDateTime": "2025-05-22 12:00",
-        "filerName": "株式会社芝浦電子",
-        "xbrlFlag": "1",
-        "docTypeCode": "300"
-      },
-      {
-        "docID": "S100VSFA",
-        "submitDateTime": "2025-05-22 12:03",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSWI",
-        "submitDateTime": "2025-05-22 12:04",
-        "filerName": "株式会社芝浦電子",
-        "xbrlFlag": "1",
-        "docTypeCode": "290"
-      },
-      {
-        "docID": "S100VSFU",
-        "submitDateTime": "2025-05-22 12:19",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSFY",
-        "submitDateTime": "2025-05-22 12:20",
-        "filerName": "三井住友ＤＳアセットマネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VS6E",
-        "submitDateTime": "2025-05-22 12:47",
-        "filerName": "ＩＸＧＳ，　Ｉｎｃ．",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSX2",
-        "submitDateTime": "2025-05-22 12:49",
-        "filerName": "クルーズ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSPK",
-        "submitDateTime": "2025-05-22 12:53",
-        "filerName": "土井　正太郎",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSR7",
-        "submitDateTime": "2025-05-22 13:00",
-        "filerName": "倉敷紡績株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSA5",
-        "submitDateTime": "2025-05-22 13:06",
-        "filerName": "株式会社髙島屋",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VSAD",
-        "submitDateTime": "2025-05-22 13:06",
-        "filerName": "株式会社髙島屋",
-        "xbrlFlag": "0",
-        "docTypeCode": "135"
-      },
-      {
-        "docID": "S100VSA7",
-        "submitDateTime": "2025-05-22 13:16",
-        "filerName": "株式会社髙島屋",
-        "xbrlFlag": "1",
-        "docTypeCode": "235"
-      },
-      {
-        "docID": "S100VSCX",
-        "submitDateTime": "2025-05-22 13:40",
-        "filerName": "須田　忠雄",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VRYS",
-        "submitDateTime": "2025-05-22 13:44",
-        "filerName": "タビオ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VSX3",
-        "submitDateTime": "2025-05-22 13:44",
-        "filerName": "木下　昭彦",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSOB",
-        "submitDateTime": "2025-05-22 13:46",
-        "filerName": "タビオ株式会社",
-        "xbrlFlag": "0",
-        "docTypeCode": "135"
-      },
-      {
-        "docID": "S100VSOD",
-        "submitDateTime": "2025-05-22 13:48",
-        "filerName": "タビオ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "235"
-      },
-      {
-        "docID": "S100VSL5",
-        "submitDateTime": "2025-05-22 13:53",
-        "filerName": "株式会社ミスターマックス・ホールディングス",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VSLE",
-        "submitDateTime": "2025-05-22 13:54",
-        "filerName": "株式会社ミスターマックス・ホールディングス",
-        "xbrlFlag": "0",
-        "docTypeCode": "135"
-      },
-      {
-        "docID": "S100VSLM",
-        "submitDateTime": "2025-05-22 13:54",
-        "filerName": "株式会社ミスターマックス・ホールディングス",
-        "xbrlFlag": "1",
-        "docTypeCode": "235"
-      },
-      {
-        "docID": "S100VSO4",
-        "submitDateTime": "2025-05-22 13:57",
-        "filerName": "株式会社乃村工藝社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VSO5",
-        "submitDateTime": "2025-05-22 13:58",
-        "filerName": "株式会社乃村工藝社",
-        "xbrlFlag": "0",
-        "docTypeCode": "135"
-      },
-      {
-        "docID": "S100VSO6",
-        "submitDateTime": "2025-05-22 14:00",
-        "filerName": "株式会社乃村工藝社",
-        "xbrlFlag": "1",
-        "docTypeCode": "235"
-      },
-      {
-        "docID": "S100VSC8",
-        "submitDateTime": "2025-05-22 14:03",
-        "filerName": "株式会社乃村工藝社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSDC",
-        "submitDateTime": "2025-05-22 14:19",
-        "filerName": "株式会社ゴルフダイジェスト社",
+        "docID": "S100VT1H",
+        "submitDateTime": "2025-05-23 11:37",
+        "filerName": "ＧＦＡ株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "360"
       },
       {
-        "docID": "S100VSN7",
-        "submitDateTime": "2025-05-22 14:24",
-        "filerName": "株式会社ベルク",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VSXX",
-        "submitDateTime": "2025-05-22 14:24",
-        "filerName": "株式会社ゼネラル・オイスター",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSNA",
-        "submitDateTime": "2025-05-22 14:25",
-        "filerName": "株式会社ベルク",
-        "xbrlFlag": "0",
-        "docTypeCode": "135"
-      },
-      {
-        "docID": "S100VSWU",
-        "submitDateTime": "2025-05-22 14:26",
-        "filerName": "スターシーズ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VSNB",
-        "submitDateTime": "2025-05-22 14:26",
-        "filerName": "株式会社ベルク",
-        "xbrlFlag": "1",
-        "docTypeCode": "235"
-      },
-      {
-        "docID": "S100VSWX",
-        "submitDateTime": "2025-05-22 14:26",
-        "filerName": "スターシーズ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "235"
-      },
-      {
-        "docID": "S100VSWY",
-        "submitDateTime": "2025-05-22 14:27",
-        "filerName": "スターシーズ株式会社",
-        "xbrlFlag": "0",
-        "docTypeCode": "135"
-      },
-      {
-        "docID": "S100VSOA",
-        "submitDateTime": "2025-05-22 14:28",
-        "filerName": "株式会社ゴルフダイジェスト社",
+        "docID": "S100VT7F",
+        "submitDateTime": "2025-05-23 11:48",
+        "filerName": "有限会社フクジュコーポレーション",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VSY1",
-        "submitDateTime": "2025-05-22 14:36",
-        "filerName": "株式会社ＧＥＮＤＡ",
+        "docID": "S100VSZM",
+        "submitDateTime": "2025-05-23 11:48",
+        "filerName": "ジャパン・インダストリアル・ソリューションズ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT7G",
+        "submitDateTime": "2025-05-23 11:53",
+        "filerName": "ＧＦＡ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT5U",
+        "submitDateTime": "2025-05-23 11:53",
+        "filerName": "株式会社東天紅",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT3J",
+        "submitDateTime": "2025-05-23 11:55",
+        "filerName": "株式会社東天紅",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT3K",
+        "submitDateTime": "2025-05-23 11:57",
+        "filerName": "株式会社東天紅",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT7K",
+        "submitDateTime": "2025-05-23 12:02",
+        "filerName": "株式会社フェニックスバイオ",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VT7M",
+        "submitDateTime": "2025-05-23 12:04",
+        "filerName": "株式会社リンクアンドモチベーション",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VT3X",
+        "submitDateTime": "2025-05-23 12:20",
+        "filerName": "株式会社　東芝",
+        "xbrlFlag": "1",
+        "docTypeCode": "360"
+      },
+      {
+        "docID": "S100VT40",
+        "submitDateTime": "2025-05-23 12:21",
+        "filerName": "株式会社　東芝",
+        "xbrlFlag": "1",
+        "docTypeCode": "360"
+      },
+      {
+        "docID": "S100VT41",
+        "submitDateTime": "2025-05-23 12:24",
+        "filerName": "株式会社　東芝",
+        "xbrlFlag": "1",
+        "docTypeCode": "360"
+      },
+      {
+        "docID": "S100VT3L",
+        "submitDateTime": "2025-05-23 12:26",
+        "filerName": "株式会社　東芝",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VSHZ",
+        "submitDateTime": "2025-05-23 12:26",
+        "filerName": "株式会社井筒屋",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSBO",
+        "submitDateTime": "2025-05-23 12:28",
+        "filerName": "株式会社井筒屋",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VSBP",
+        "submitDateTime": "2025-05-23 12:30",
+        "filerName": "株式会社井筒屋",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT7S",
+        "submitDateTime": "2025-05-23 12:32",
+        "filerName": "株式会社井筒屋",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VS9H",
+        "submitDateTime": "2025-05-23 12:39",
+        "filerName": "株式会社お金のデザイン",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSIY",
+        "submitDateTime": "2025-05-23 12:50",
+        "filerName": "伊勢興産株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "360"
+      },
+      {
+        "docID": "S100VS7Y",
+        "submitDateTime": "2025-05-23 13:00",
+        "filerName": "ポート株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT2Y",
+        "submitDateTime": "2025-05-23 13:00",
+        "filerName": "ウェルネオシュガー株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "190"
+      },
+      {
+        "docID": "S100VRZG",
+        "submitDateTime": "2025-05-23 13:01",
+        "filerName": "ＮＩＰＰＯＮ　ＥＸＰＲＥＳＳホールディングス株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "080"
+      },
+      {
+        "docID": "S100VT25",
+        "submitDateTime": "2025-05-23 13:07",
+        "filerName": "株式会社魚喜",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT29",
+        "submitDateTime": "2025-05-23 13:08",
+        "filerName": "株式会社魚喜",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT2C",
+        "submitDateTime": "2025-05-23 13:08",
+        "filerName": "株式会社魚喜",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT2E",
+        "submitDateTime": "2025-05-23 13:10",
+        "filerName": "株式会社魚喜",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VT7P",
+        "submitDateTime": "2025-05-23 13:16",
+        "filerName": "株式会社セブン＆アイ・ホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT7Q",
+        "submitDateTime": "2025-05-23 13:19",
+        "filerName": "株式会社セブン＆アイ・ホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT7R",
+        "submitDateTime": "2025-05-23 13:21",
+        "filerName": "株式会社セブン＆アイ・ホールディングス",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT37",
+        "submitDateTime": "2025-05-23 13:22",
+        "filerName": "Ｅｖｏ　Ｆｕｎｄ",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT8A",
+        "submitDateTime": "2025-05-23 13:22",
+        "filerName": "株式会社北の達人コーポレーション",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VT5B",
+        "submitDateTime": "2025-05-23 13:33",
+        "filerName": "Ｅｖｏ　Ｆｕｎｄ",
+        "xbrlFlag": "1",
+        "docTypeCode": "360"
+      },
+      {
+        "docID": "S100VT2W",
+        "submitDateTime": "2025-05-23 13:35",
+        "filerName": "Ｅｖｏ　Ｆｕｎｄ",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VS5P",
+        "submitDateTime": "2025-05-23 13:41",
+        "filerName": "株式会社　放電精密加工研究所",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VS5Q",
+        "submitDateTime": "2025-05-23 13:47",
+        "filerName": "株式会社　放電精密加工研究所",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VS5R",
+        "submitDateTime": "2025-05-23 13:48",
+        "filerName": "株式会社　放電精密加工研究所",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT6W",
+        "submitDateTime": "2025-05-23 13:50",
+        "filerName": "株式会社アルファクス・フード・システム",
+        "xbrlFlag": "1",
+        "docTypeCode": "190"
+      },
+      {
+        "docID": "S100VSNY",
+        "submitDateTime": "2025-05-23 13:57",
+        "filerName": "ＯＬＰ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｌｉｍｉｔｅｄ",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VSX6",
+        "submitDateTime": "2025-05-23 14:04",
+        "filerName": "日鉄興和不動産株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VT8O",
+        "submitDateTime": "2025-05-23 14:06",
+        "filerName": "マックスバリュ東海株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT91",
+        "submitDateTime": "2025-05-23 14:09",
+        "filerName": "マックスバリュ東海株式会社",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT7C",
+        "submitDateTime": "2025-05-23 14:11",
+        "filerName": "エヌビディアコーポレーション",
+        "xbrlFlag": "0",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT95",
+        "submitDateTime": "2025-05-23 14:15",
+        "filerName": "福田　孝太郎",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT98",
+        "submitDateTime": "2025-05-23 14:16",
+        "filerName": "マックスバリュ東海株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT92",
+        "submitDateTime": "2025-05-23 14:18",
+        "filerName": "平和不動産株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VS64",
+        "submitDateTime": "2025-05-23 14:19",
+        "filerName": "古野電気株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VS7X",
+        "submitDateTime": "2025-05-23 14:24",
+        "filerName": "日鉄興和不動産株式会社",
         "xbrlFlag": "0",
         "docTypeCode": "090"
       },
       {
-        "docID": "S100VSOG",
-        "submitDateTime": "2025-05-22 14:39",
-        "filerName": "石坂　信也",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
+        "docID": "S100VS6O",
+        "submitDateTime": "2025-05-23 14:33",
+        "filerName": "インドネシア共和国",
+        "xbrlFlag": "0",
+        "docTypeCode": "100"
       },
       {
-        "docID": "S100VSXG",
-        "submitDateTime": "2025-05-22 14:41",
-        "filerName": "笠原　健治",
+        "docID": "S100VT3C",
+        "submitDateTime": "2025-05-23 14:44",
+        "filerName": "久光製薬株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "360"
+        "docTypeCode": "180"
       },
       {
-        "docID": "S100VS9X",
-        "submitDateTime": "2025-05-22 14:43",
-        "filerName": "ゴールドマン・サックス証券株式会社",
+        "docID": "S100VT9U",
+        "submitDateTime": "2025-05-23 14:52",
+        "filerName": "株式会社ジーフット",
         "xbrlFlag": "1",
-        "docTypeCode": "350"
+        "docTypeCode": "180"
       },
       {
-        "docID": "S100VSOM",
-        "submitDateTime": "2025-05-22 14:43",
-        "filerName": "ＦＯＵＲ　ＳＥＡＳＯＮＳ　ＡＳＩＡ　ＩＮＶＥＳＴＭＥＮＴ　ＰＴＥ　ＬＴＤ",
+        "docID": "S100VT78",
+        "submitDateTime": "2025-05-23 14:53",
+        "filerName": "株式会社小山カントリー倶楽部",
         "xbrlFlag": "1",
-        "docTypeCode": "350"
+        "docTypeCode": "180"
       },
       {
-        "docID": "S100VSA6",
-        "submitDateTime": "2025-05-22 14:51",
-        "filerName": "ゴールドマン・サックス証券株式会社",
+        "docID": "S100VT69",
+        "submitDateTime": "2025-05-23 14:55",
+        "filerName": "久光製薬株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "350"
+        "docTypeCode": "120"
       },
       {
-        "docID": "S100VS48",
-        "submitDateTime": "2025-05-22 15:00",
+        "docID": "S100VT3E",
+        "submitDateTime": "2025-05-23 14:58",
+        "filerName": "久光製薬株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT3Z",
+        "submitDateTime": "2025-05-23 14:59",
+        "filerName": "日揮ホールディングス株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "080"
+      },
+      {
+        "docID": "S100VSZG",
+        "submitDateTime": "2025-05-23 15:00",
+        "filerName": "ディップ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT3F",
+        "submitDateTime": "2025-05-23 15:00",
+        "filerName": "久光製薬株式会社",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT06",
+        "submitDateTime": "2025-05-23 15:01",
+        "filerName": "ディップ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VSJV",
+        "submitDateTime": "2025-05-23 15:02",
         "filerName": "ハイツ・キャピタル・マネジメント・インク",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VSOS",
-        "submitDateTime": "2025-05-22 15:01",
-        "filerName": "株式会社オンワードホールディングス",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSKJ",
-        "submitDateTime": "2025-05-22 15:02",
-        "filerName": "株式会社オンワードホールディングス",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSWQ",
-        "submitDateTime": "2025-05-22 15:08",
-        "filerName": "株式会社グローバルウェイ",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSX1",
-        "submitDateTime": "2025-05-22 15:10",
-        "filerName": "株式会社グローバルウェイ",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSWT",
-        "submitDateTime": "2025-05-22 15:14",
-        "filerName": "株式会社ツルハホールディングス",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VRWY",
-        "submitDateTime": "2025-05-22 15:14",
-        "filerName": "シティグループ・グローバル・マーケッツ・リミテッド",
-        "xbrlFlag": "1",
-        "docTypeCode": "360"
-      },
-      {
-        "docID": "S100VR5N",
-        "submitDateTime": "2025-05-22 10:48",
-        "filerName": "株式会社電通グループ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSYD",
-        "submitDateTime": "2025-05-22 15:24",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSZ2",
-        "submitDateTime": "2025-05-22 15:24",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSYI",
-        "submitDateTime": "2025-05-22 15:24",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSZB",
-        "submitDateTime": "2025-05-22 15:24",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSYF",
-        "submitDateTime": "2025-05-22 15:24",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSZ6",
-        "submitDateTime": "2025-05-22 15:24",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSZ0",
-        "submitDateTime": "2025-05-22 15:24",
-        "filerName": "野村證券株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSQ8",
-        "submitDateTime": "2025-05-22 15:30",
-        "filerName": "株式会社コスモスイニシア",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSYZ",
-        "submitDateTime": "2025-05-22 15:30",
-        "filerName": "株式会社北里コーポレーション",
-        "xbrlFlag": "1",
-        "docTypeCode": "030"
-      },
-      {
-        "docID": "S100VS62",
-        "submitDateTime": "2025-05-22 15:30",
-        "filerName": "古野電気株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VS63",
-        "submitDateTime": "2025-05-22 15:31",
-        "filerName": "古野電気株式会社",
+        "docID": "S100VT08",
+        "submitDateTime": "2025-05-23 15:02",
+        "filerName": "ディップ株式会社",
         "xbrlFlag": "0",
         "docTypeCode": "135"
       },
       {
-        "docID": "S100VSJF",
-        "submitDateTime": "2025-05-22 15:31",
-        "filerName": "古野電気株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "235"
+        "docID": "S100VT3O",
+        "submitDateTime": "",
+        "filerName": "",
+        "xbrlFlag": "0",
+        "docTypeCode": ""
       },
       {
-        "docID": "S100VSNG",
-        "submitDateTime": "2025-05-22 15:31",
-        "filerName": "ひびき・パース・アドバイザーズ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VS07",
-        "submitDateTime": "2025-05-22 15:33",
-        "filerName": "オービス・インベストメント・マネジメント・リミテッド",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSY6",
-        "submitDateTime": "2025-05-22 15:34",
-        "filerName": "株式会社セルム",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSXU",
-        "submitDateTime": "2025-05-22 15:38",
-        "filerName": "スズデン株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSP4",
-        "submitDateTime": "2025-05-22 15:38",
-        "filerName": "マイルストーン・キャピタル・マネジメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSOE",
-        "submitDateTime": "2025-05-22 15:39",
-        "filerName": "マッコーリー　バンク　リミテッド",
-        "xbrlFlag": "1",
-        "docTypeCode": "360"
-      },
-      {
-        "docID": "S100VSKX",
-        "submitDateTime": "2025-05-22 15:40",
-        "filerName": "マッコーリー　バンク　リミテッド",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VST5",
-        "submitDateTime": "2025-05-22 15:40",
-        "filerName": "沖電気工業株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSO9",
-        "submitDateTime": "2025-05-22 15:41",
-        "filerName": "株式会社じげん",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSN4",
-        "submitDateTime": "2025-05-22 15:41",
-        "filerName": "マッコーリー　バンク　リミテッド",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VRR4",
-        "submitDateTime": "2025-05-22 15:41",
-        "filerName": "シンフォニー・フィナンシャル・パートナーズ（シンガポール）ピーティーイー・リミテッド",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSOV",
-        "submitDateTime": "2025-05-22 15:45",
-        "filerName": "Ｌｏｎｇ　Ｃｏｒｒｉｄｏｒ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｌｉｍｉｔｅｄ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VT0C",
-        "submitDateTime": "2025-05-22 15:46",
-        "filerName": "株式会社ジャムコ",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSP5",
-        "submitDateTime": "2025-05-22 15:46",
-        "filerName": "大和証券リビング投資法人",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VT0B",
-        "submitDateTime": "2025-05-22 15:47",
-        "filerName": "ミネベアミツミ株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "250"
-      },
-      {
-        "docID": "S100VSDA",
-        "submitDateTime": "2025-05-22 15:48",
-        "filerName": "大木ヘルスケアホールディングス株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VT07",
-        "submitDateTime": "2025-05-22 15:48",
-        "filerName": "牧　寛之",
-        "xbrlFlag": "1",
-        "docTypeCode": "250"
-      },
-      {
-        "docID": "S100VSJM",
-        "submitDateTime": "2025-05-22 15:49",
-        "filerName": "ＳＢＩインベストメント株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSWB",
-        "submitDateTime": "2025-05-22 15:51",
-        "filerName": "イオンディライト株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSP6",
-        "submitDateTime": "2025-05-22 15:51",
-        "filerName": "大和証券リビング投資法人",
+        "docID": "S100VSN8",
+        "submitDateTime": "2025-05-23 15:03",
+        "filerName": "ＴＤＫ株式会社",
         "xbrlFlag": "0",
         "docTypeCode": "090"
       },
       {
-        "docID": "S100VSLG",
-        "submitDateTime": "2025-05-22 15:52",
-        "filerName": "株式会社ＪＳＨ",
+        "docID": "S100VT8S",
+        "submitDateTime": "2025-05-23 15:04",
+        "filerName": "株式会社チノー",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VSNE",
-        "submitDateTime": "2025-05-22 15:53",
-        "filerName": "ＳＢＩインベストメント株式会社",
+        "docID": "S100VT9V",
+        "submitDateTime": "2025-05-23 15:05",
+        "filerName": "ディップ株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "350"
+        "docTypeCode": "180"
       },
       {
-        "docID": "S100VT0D",
-        "submitDateTime": "2025-05-22 15:53",
-        "filerName": "株式会社海帆",
-        "xbrlFlag": "1",
-        "docTypeCode": "130"
+        "docID": "S100VT6J",
+        "submitDateTime": "",
+        "filerName": "",
+        "xbrlFlag": "0",
+        "docTypeCode": ""
       },
       {
-        "docID": "S100VT0O",
-        "submitDateTime": "2025-05-22 15:54",
-        "filerName": "株式会社海帆",
+        "docID": "S100VT5G",
+        "submitDateTime": "2025-05-23 15:07",
+        "filerName": "株式会社光優ホールディングス",
+        "xbrlFlag": "0",
+        "docTypeCode": "200"
+      },
+      {
+        "docID": "S100VS36",
+        "submitDateTime": "2025-05-23 15:07",
+        "filerName": "ＳＦＰホールディングス株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VS37",
+        "submitDateTime": "2025-05-23 15:08",
+        "filerName": "ＳＦＰホールディングス株式会社",
         "xbrlFlag": "0",
         "docTypeCode": "135"
       },
       {
-        "docID": "S100VT0J",
-        "submitDateTime": "2025-05-22 15:55",
-        "filerName": "牧　寛之",
+        "docID": "S100VS38",
+        "submitDateTime": "2025-05-23 15:09",
+        "filerName": "ＳＦＰホールディングス株式会社",
         "xbrlFlag": "1",
-        "docTypeCode": "310"
+        "docTypeCode": "235"
       },
       {
-        "docID": "S100VRW8",
-        "submitDateTime": "2025-05-22 15:55",
-        "filerName": "さわかみ投信株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "160"
-      },
-      {
-        "docID": "S100VSXH",
-        "submitDateTime": "2025-05-22 15:56",
-        "filerName": "株式会社ハピネス・アンド・ディ",
+        "docID": "S100VS3B",
+        "submitDateTime": "2025-05-23 15:09",
+        "filerName": "ＳＦＰホールディングス株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VRYO",
-        "submitDateTime": "2025-05-22 16:00",
-        "filerName": "ＳＢＩアセットマネジメント株式会社",
+        "docID": "S100VT4C",
+        "submitDateTime": "2025-05-23 15:13",
+        "filerName": "タイヨウ・パシフィック・パートナーズ・エルピー",
+        "xbrlFlag": "1",
+        "docTypeCode": "360"
+      },
+      {
+        "docID": "S100VT0R",
+        "submitDateTime": "2025-05-23 15:22",
+        "filerName": "株式会社イトーヨーギョー",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSSL",
+        "submitDateTime": "2025-05-23 15:26",
+        "filerName": "株式会社オンワードホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSPY",
+        "submitDateTime": "2025-05-23 15:27",
+        "filerName": "株式会社オンワードホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VTA8",
+        "submitDateTime": "2025-05-23 15:27",
+        "filerName": "株式会社竹内製作所",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VSV3",
+        "submitDateTime": "2025-05-23 15:27",
+        "filerName": "Ｅｖｏ　Ｆｕｎｄ",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VT03",
-        "submitDateTime": "2025-05-22 16:00",
-        "filerName": "株式会社海帆",
+        "docID": "S100VSPP",
+        "submitDateTime": "2025-05-23 15:27",
+        "filerName": "株式会社オンワードホールディングス",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT7N",
+        "submitDateTime": "2025-05-23 15:28",
+        "filerName": "株式会社オンワードホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSP7",
+        "submitDateTime": "2025-05-23 15:29",
+        "filerName": "Ｅｖｏ　Ｆｕｎｄ",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT9X",
+        "submitDateTime": "2025-05-23 15:30",
+        "filerName": "株式会社　セキド",
         "xbrlFlag": "1",
         "docTypeCode": "030"
       },
       {
-        "docID": "S100VS9M",
-        "submitDateTime": "2025-05-22 16:00",
-        "filerName": "ジャフコ　グループ株式会社",
+        "docID": "S100VTA5",
+        "submitDateTime": "2025-05-23 15:30",
+        "filerName": "株式会社エータイ",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VSBK",
+        "submitDateTime": "2025-05-23 15:30",
+        "filerName": "ありあけキャピタル株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VT0I",
-        "submitDateTime": "2025-05-22 16:00",
-        "filerName": "３Ｄ　Ｉｎｖｅｓｔｍｅｎｔ　Ｐａｒｔｎｅｒｓ　Ｐｔｅ．　Ｌｔｄ．",
+        "docID": "S100VT8L",
+        "submitDateTime": "2025-05-23 15:30",
+        "filerName": "株式会社フーバーブレイン",
         "xbrlFlag": "1",
-        "docTypeCode": "350"
+        "docTypeCode": "030"
       },
       {
-        "docID": "S100VSPR",
-        "submitDateTime": "2025-05-22 16:01",
-        "filerName": "Ｓａｎｓａｎ株式会社",
+        "docID": "S100VS96",
+        "submitDateTime": "2025-05-23 15:30",
+        "filerName": "株式会社ＳＭＢＣ信託銀行",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VTAC",
+        "submitDateTime": "2025-05-23 15:31",
+        "filerName": "株式会社ＬＡホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VSWZ",
+        "submitDateTime": "2025-05-23 15:31",
+        "filerName": "株式会社ＴＳＩホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VRXT",
+        "submitDateTime": "2025-05-23 15:31",
+        "filerName": "株式会社クリーマ",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT50",
+        "submitDateTime": "2025-05-23 15:31",
+        "filerName": "株式会社インターネットイニシアティブ",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VTAF",
+        "submitDateTime": "2025-05-23 15:31",
+        "filerName": "株式会社ＬＡホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VT76",
+        "submitDateTime": "2025-05-23 15:31",
+        "filerName": "株式会社エイチ・アイ・エス",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VRRF",
-        "submitDateTime": "2025-05-22 16:03",
-        "filerName": "ＬＩＭ　Ａｄｖｉｓｏｒｓ　Ｌｉｍｉｔｅｄ",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
+        "docID": "S100VRXV",
+        "submitDateTime": "2025-05-23 15:31",
+        "filerName": "株式会社クリーマ",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
       },
       {
-        "docID": "S100VSYV",
-        "submitDateTime": "2025-05-22 16:03",
-        "filerName": "タビオ株式会社",
+        "docID": "S100VT5X",
+        "submitDateTime": "2025-05-23 15:31",
+        "filerName": "株式会社富士通ゼネラル",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VSYC",
-        "submitDateTime": "2025-05-22 16:04",
-        "filerName": "株式会社ジェイエイシーリクルートメント",
+        "docID": "S100VRXU",
+        "submitDateTime": "2025-05-23 15:32",
+        "filerName": "株式会社クリーマ",
         "xbrlFlag": "1",
-        "docTypeCode": "040"
+        "docTypeCode": "235"
       },
       {
-        "docID": "S100VSXN",
-        "submitDateTime": "2025-05-22 16:04",
-        "filerName": "野村證券株式会社",
+        "docID": "S100VTAI",
+        "submitDateTime": "2025-05-23 15:32",
+        "filerName": "株式会社竹内製作所",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VSGL",
+        "submitDateTime": "2025-05-23 15:32",
+        "filerName": "株式会社ＴＳＩホールディングス",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT6I",
+        "submitDateTime": "2025-05-23 15:32",
+        "filerName": "株式会社メディア工房",
+        "xbrlFlag": "1",
+        "docTypeCode": "030"
+      },
+      {
+        "docID": "S100VS8Y",
+        "submitDateTime": "2025-05-23 15:33",
+        "filerName": "みさき投資株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VT0U",
-        "submitDateTime": "2025-05-22 16:04",
-        "filerName": "崔　一鳴",
+        "docID": "S100VSGO",
+        "submitDateTime": "2025-05-23 15:33",
+        "filerName": "株式会社ＴＳＩホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT9I",
+        "submitDateTime": "2025-05-23 15:34",
+        "filerName": "秋元　之浩",
+        "xbrlFlag": "1",
+        "docTypeCode": "360"
+      },
+      {
+        "docID": "S100VSB1",
+        "submitDateTime": "2025-05-23 15:36",
+        "filerName": "株式会社ＢｕｙＳｅｌｌ　Ｔｅｃｈｎｏｌｏｇｉｅｓ",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VTAK",
+        "submitDateTime": "2025-05-23 15:40",
+        "filerName": "株式会社竹内製作所",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT79",
+        "submitDateTime": "2025-05-23 15:40",
+        "filerName": "穴吹興産株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VTAL",
+        "submitDateTime": "2025-05-23 15:41",
+        "filerName": "大和ハウスリート投資法人",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VTAG",
+        "submitDateTime": "2025-05-23 15:41",
+        "filerName": "村上　範義",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VSXZ",
-        "submitDateTime": "2025-05-22 16:06",
+        "docID": "S100VSZJ",
+        "submitDateTime": "2025-05-23 15:41",
+        "filerName": "シンメンテホールディングス株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT7I",
+        "submitDateTime": "2025-05-23 15:44",
+        "filerName": "ヨシコン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSWH",
+        "submitDateTime": "2025-05-23 15:46",
+        "filerName": "ソン　ユウ　ニン（Ｓｕｎ　Ｙｏｕ　Ｎｉｎｇ）",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VSZV",
+        "submitDateTime": "2025-05-23 15:46",
+        "filerName": "シンメンテホールディングス株式会社",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT71",
+        "submitDateTime": "2025-05-23 15:47",
+        "filerName": "日本電気株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VS2Y",
+        "submitDateTime": "2025-05-23 15:49",
+        "filerName": "光通信株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT75",
+        "submitDateTime": "2025-05-23 15:49",
+        "filerName": "日本電気株式会社",
+        "xbrlFlag": "0",
+        "docTypeCode": "090"
+      },
+      {
+        "docID": "S100VROE",
+        "submitDateTime": "2025-05-23 15:50",
+        "filerName": "株式会社ライラック",
+        "xbrlFlag": "1",
+        "docTypeCode": "360"
+      },
+      {
+        "docID": "S100VSZS",
+        "submitDateTime": "2025-05-23 15:50",
+        "filerName": "シンメンテホールディングス株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VS2Z",
+        "submitDateTime": "2025-05-23 15:53",
+        "filerName": "光通信株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT93",
+        "submitDateTime": "2025-05-23 15:53",
+        "filerName": "有限会社フクジュコーポレーション",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VSXB",
+        "submitDateTime": "2025-05-23 15:54",
+        "filerName": "株式会社日本抵抗器製作所",
+        "xbrlFlag": "1",
+        "docTypeCode": "130"
+      },
+      {
+        "docID": "S100VT89",
+        "submitDateTime": "2025-05-23 15:55",
+        "filerName": "谷村　尚永",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VTAZ",
+        "submitDateTime": "2025-05-23 15:55",
+        "filerName": "株式会社サカイホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "240"
+      },
+      {
+        "docID": "S100VTB3",
+        "submitDateTime": "2025-05-23 15:57",
+        "filerName": "株式会社日本抵抗器製作所",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT3Y",
+        "submitDateTime": "2025-05-23 16:00",
+        "filerName": "株式会社長栄",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VTAQ",
+        "submitDateTime": "2025-05-23 16:00",
+        "filerName": "株式会社芝浦電子",
+        "xbrlFlag": "1",
+        "docTypeCode": "300"
+      },
+      {
+        "docID": "S100VRYL",
+        "submitDateTime": "2025-05-23 16:00",
+        "filerName": "ｆｕｎｄｎｏｔｅ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VSJ8",
+        "submitDateTime": "2025-05-23 16:00",
+        "filerName": "ＡＮＤＹ　＆　ＰＡＲＴＮＥＲＳ　ＰＴＥ．ＬＴＤ．",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT28",
+        "submitDateTime": "2025-05-23 16:00",
+        "filerName": "株式会社エスクリ",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VTAB",
+        "submitDateTime": "2025-05-23 16:00",
+        "filerName": "グロース・キャピタル株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT1N",
+        "submitDateTime": "2025-05-23 16:00",
+        "filerName": "株式会社チヨダ",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VTAD",
+        "submitDateTime": "2025-05-23 16:00",
         "filerName": "ＥＮＥＣＨＡＮＧＥ株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VRVR",
-        "submitDateTime": "2025-05-22 16:07",
-        "filerName": "さわかみ投信株式会社",
+        "docID": "S100VT1Q",
+        "submitDateTime": "2025-05-23 16:01",
+        "filerName": "株式会社チヨダ",
         "xbrlFlag": "1",
-        "docTypeCode": "040"
+        "docTypeCode": "235"
       },
       {
-        "docID": "S100VT0L",
-        "submitDateTime": "2025-05-22 16:07",
-        "filerName": "ＡＮＡホールディングス株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VT0Z",
-        "submitDateTime": "2025-05-22 16:07",
-        "filerName": "株式会社ＢＣＪ－９２",
-        "xbrlFlag": "1",
-        "docTypeCode": "270"
-      },
-      {
-        "docID": "S100VRWX",
-        "submitDateTime": "2025-05-22 16:09",
-        "filerName": "株式会社ＢＣＪ－９２",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSXM",
-        "submitDateTime": "2025-05-22 16:17",
-        "filerName": "株式会社ツカダ・グローバルホールディング",
+        "docID": "S100VTAS",
+        "submitDateTime": "2025-05-23 16:02",
+        "filerName": "株式会社メディパルホールディングス",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VSM8",
-        "submitDateTime": "2025-05-22 16:17",
-        "filerName": "株式会社平賀",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
+        "docID": "S100VT1I",
+        "submitDateTime": "2025-05-23 16:02",
+        "filerName": "株式会社チヨダ",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
       },
       {
-        "docID": "S100VT17",
-        "submitDateTime": "2025-05-22 16:28",
-        "filerName": "株式会社ジャパンディスプレイ",
+        "docID": "S100VTAT",
+        "submitDateTime": "2025-05-23 16:02",
+        "filerName": "久保　努",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VTB9",
+        "submitDateTime": "2025-05-23 16:03",
+        "filerName": "ＨＳホールディングス株式会社",
         "xbrlFlag": "1",
         "docTypeCode": "190"
       },
       {
-        "docID": "S100VT14",
-        "submitDateTime": "2025-05-22 16:32",
-        "filerName": "石井　太",
+        "docID": "S100VS9D",
+        "submitDateTime": "2025-05-23 16:03",
+        "filerName": "株式会社シティインデックスイレブンス",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT9Q",
+        "submitDateTime": "2025-05-23 16:06",
+        "filerName": "株式会社クリーマ",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VT82",
+        "submitDateTime": "2025-05-23 16:10",
+        "filerName": "株式会社メディカル一光グループ",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT84",
+        "submitDateTime": "2025-05-23 16:10",
+        "filerName": "株式会社メディカル一光グループ",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT85",
+        "submitDateTime": "2025-05-23 16:11",
+        "filerName": "株式会社メディカル一光グループ",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VT97",
+        "submitDateTime": "2025-05-23 16:11",
+        "filerName": "牧　寛之",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT86",
+        "submitDateTime": "2025-05-23 16:11",
+        "filerName": "株式会社メディカル一光グループ",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VTBE",
+        "submitDateTime": "2025-05-23 16:13",
+        "filerName": "株式会社ＢＣＪ－９８",
+        "xbrlFlag": "1",
+        "docTypeCode": "250"
+      },
+      {
+        "docID": "S100VTBG",
+        "submitDateTime": "2025-05-23 16:13",
+        "filerName": "株式会社タカキュー",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VTAY",
+        "submitDateTime": "2025-05-23 16:16",
+        "filerName": "株式会社エディア",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VS6C",
+        "submitDateTime": "2025-05-23 16:19",
+        "filerName": "京都大学イノベーションキャピタル株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "350"
+      },
+      {
+        "docID": "S100VT8K",
+        "submitDateTime": "2025-05-23 16:23",
+        "filerName": "株式会社インターネットインフィニティー",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VTBF",
+        "submitDateTime": "2025-05-23 16:26",
+        "filerName": "株式会社エディア",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT3I",
+        "submitDateTime": "2025-05-23 16:28",
+        "filerName": "株式会社日本創発グループ",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSPM",
+        "submitDateTime": "2025-05-23 16:29",
+        "filerName": "株式会社セレコーポレーション",
+        "xbrlFlag": "1",
+        "docTypeCode": "120"
+      },
+      {
+        "docID": "S100VT7U",
+        "submitDateTime": "2025-05-23 16:29",
+        "filerName": "株式会社エディア",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VT2N",
+        "submitDateTime": "2025-05-23 16:29",
+        "filerName": "株式会社セレコーポレーション",
+        "xbrlFlag": "0",
+        "docTypeCode": "135"
+      },
+      {
+        "docID": "S100VTA9",
+        "submitDateTime": "2025-05-23 16:30",
+        "filerName": "新日本海フェリー株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "170"
+      },
+      {
+        "docID": "S100VT2I",
+        "submitDateTime": "2025-05-23 16:30",
+        "filerName": "株式会社セレコーポレーション",
+        "xbrlFlag": "1",
+        "docTypeCode": "235"
+      },
+      {
+        "docID": "S100VTBR",
+        "submitDateTime": "2025-05-23 16:31",
+        "filerName": "タカノ株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VSFK",
+        "submitDateTime": "2025-05-23 16:36",
+        "filerName": "合同会社エメラルド",
         "xbrlFlag": "1",
         "docTypeCode": "360"
       },
       {
-        "docID": "S100VSMD",
-        "submitDateTime": "2025-05-22 16:32",
-        "filerName": "ギークス株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VS6A",
-        "submitDateTime": "2025-05-22 16:35",
-        "filerName": "アセット・バリュー・インベスターズ・リミテッド",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VT1B",
-        "submitDateTime": "2025-05-22 16:36",
-        "filerName": "光通信株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSQ0",
-        "submitDateTime": "2025-05-22 16:40",
-        "filerName": "株式会社マックハウス",
-        "xbrlFlag": "1",
-        "docTypeCode": "120"
-      },
-      {
-        "docID": "S100VSR5",
-        "submitDateTime": "2025-05-22 16:41",
-        "filerName": "株式会社マックハウス",
-        "xbrlFlag": "0",
-        "docTypeCode": "135"
-      },
-      {
-        "docID": "S100VRUW",
-        "submitDateTime": "2025-05-22 16:42",
-        "filerName": "光通信株式会社",
-        "xbrlFlag": "1",
-        "docTypeCode": "350"
-      },
-      {
-        "docID": "S100VSRE",
-        "submitDateTime": "2025-05-22 16:42",
-        "filerName": "株式会社マックハウス",
+        "docID": "S100VTBV",
+        "submitDateTime": "2025-05-23 16:36",
+        "filerName": "株式会社エディア",
         "xbrlFlag": "1",
         "docTypeCode": "235"
       },
       {
-        "docID": "S100VT18",
-        "submitDateTime": "2025-05-22 16:43",
-        "filerName": "株式会社　セキド",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSRV",
-        "submitDateTime": "2025-05-22 16:43",
-        "filerName": "株式会社マックハウス",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VSS2",
-        "submitDateTime": "2025-05-22 16:44",
-        "filerName": "株式会社マックハウス",
-        "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VT1D",
-        "submitDateTime": "2025-05-22 16:46",
-        "filerName": "野村證券株式会社",
+        "docID": "S100VTB4",
+        "submitDateTime": "2025-05-23 16:37",
+        "filerName": "有限会社フクジュコーポレーション",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VSNV",
-        "submitDateTime": "2025-05-22 16:46",
-        "filerName": "山田　亨",
+        "docID": "S100VTBU",
+        "submitDateTime": "2025-05-23 16:39",
+        "filerName": "株式会社ＴＳＩホールディングス",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VT8I",
+        "submitDateTime": "2025-05-23 16:44",
+        "filerName": "テクノホライゾン株式会社",
+        "xbrlFlag": "1",
+        "docTypeCode": "180"
+      },
+      {
+        "docID": "S100VTBY",
+        "submitDateTime": "2025-05-23 16:48",
+        "filerName": "有限会社フクジュコーポレーション",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VSHV",
-        "submitDateTime": "2025-05-22 16:52",
-        "filerName": "宮崎　良一",
+        "docID": "S100VTC8",
+        "submitDateTime": "2025-05-23 16:55",
+        "filerName": "株式会社日新",
+        "xbrlFlag": "1",
+        "docTypeCode": "300"
+      },
+      {
+        "docID": "S100VTC6",
+        "submitDateTime": "2025-05-23 16:58",
+        "filerName": "有限会社フクジュコーポレーション",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VT1K",
-        "submitDateTime": "2025-05-22 16:53",
-        "filerName": "平和不動産リート投資法人",
-        "xbrlFlag": "1",
-        "docTypeCode": "040"
-      },
-      {
-        "docID": "S100VT1V",
-        "submitDateTime": "2025-05-22 16:54",
-        "filerName": "平和不動産リート投資法人",
-        "xbrlFlag": "1",
-        "docTypeCode": "040"
-      },
-      {
-        "docID": "S100VT1J",
-        "submitDateTime": "2025-05-22 16:58",
-        "filerName": "平和不動産リート投資法人",
-        "xbrlFlag": "1",
-        "docTypeCode": "040"
-      },
-      {
-        "docID": "S100VSNL",
-        "submitDateTime": "2025-05-22 16:59",
-        "filerName": "株式会社コックス",
+        "docID": "S100VTC5",
+        "submitDateTime": "2025-05-23 17:01",
+        "filerName": "株式会社ボードルア",
         "xbrlFlag": "1",
         "docTypeCode": "120"
       },
       {
-        "docID": "S100VSNN",
-        "submitDateTime": "2025-05-22 17:00",
-        "filerName": "株式会社コックス",
+        "docID": "S100VTC9",
+        "submitDateTime": "2025-05-23 17:02",
+        "filerName": "株式会社ボードルア",
         "xbrlFlag": "0",
         "docTypeCode": "135"
       },
       {
-        "docID": "S100VSNO",
-        "submitDateTime": "2025-05-22 17:00",
-        "filerName": "株式会社コックス",
+        "docID": "S100VTB2",
+        "submitDateTime": "2025-05-23 17:03",
+        "filerName": "株式会社ボードルア",
         "xbrlFlag": "1",
         "docTypeCode": "235"
       },
       {
-        "docID": "S100VSNP",
-        "submitDateTime": "2025-05-22 17:00",
-        "filerName": "株式会社コックス",
+        "docID": "S100VTA7",
+        "submitDateTime": "2025-05-23 17:03",
+        "filerName": "株式会社ボードルア",
         "xbrlFlag": "1",
         "docTypeCode": "180"
       },
       {
-        "docID": "S100VT1S",
-        "submitDateTime": "2025-05-22 17:06",
-        "filerName": "有限会社ローゼンクイーン商会",
+        "docID": "S100VTAA",
+        "submitDateTime": "2025-05-23 17:05",
+        "filerName": "谷　秋子",
         "xbrlFlag": "1",
         "docTypeCode": "350"
       },
       {
-        "docID": "S100VSOY",
-        "submitDateTime": "2025-05-22 17:10",
-        "filerName": "日本管財ホールディングス株式会社",
+        "docID": "S100VTCB",
+        "submitDateTime": "2025-05-23 17:06",
+        "filerName": "有限会社フクジュコーポレーション",
         "xbrlFlag": "1",
-        "docTypeCode": "180"
-      },
-      {
-        "docID": "S100VT3R",
-        "submitDateTime": "2025-05-22 17:15",
-        "filerName": "平和不動産リート投資法人",
-        "xbrlFlag": "1",
-        "docTypeCode": "040"
+        "docTypeCode": "350"
       }
     ]
   }

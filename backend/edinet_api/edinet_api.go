@@ -59,6 +59,109 @@ var OperatingCFTags = []string{
 	"NetCashProvidedByOperatingActivitiesUSGAAP",
 }
 
+// 利益剰余金に該当するタグ一覧
+var retainedEarningsTags = []string{
+    "RetainedEarnings",
+    "RetainedEarningsAccumulated",
+    "RetainedEarningsSummaryOfBusinessResults",
+    "ProfitLossAccumulated",
+    "RetainedEarningsIFRS",
+    "RetainedEarningsBroughtForward",
+    "RetainedEarningsCarriedForward",
+    "OtherComponentsOfEquity",
+}
+
+//税引前当期利益に該当するタグ一覧
+var preTaxIncomeTags = []string{
+    "ProfitLossBeforeTax",
+    "ProfitLossBeforeIncomeTaxesSummaryOfBusinessResults",
+    "ProfitBeforeTax",
+    "IncomeLossFromContinuingOperationsBeforeIncomeTaxes",
+    "ProfitLossBeforeTaxIFRS",
+    "ProfitLossBeforeIncomeTaxIFRS",
+	"IncomeBeforeIncomeTaxes",//日本電解株式会社
+}
+
+//棚卸資産に該当するタグ一覧
+var inventoryTags = []string{
+    "Inventories",
+    "InventoriesSummaryOfBusinessResults",
+    "InventoryNet",
+    "InventoryAndOtherCurrentAssets",
+    "InventoryAssets",
+    "InventoriesNet",
+    "InventoriesIFRS",
+	"InventoriesCAIFRS",//TOYOTA
+}
+
+//支払利息に該当するタグ一覧
+var interestExpenseTags = []string{
+    "InterestExpense",
+    "InterestExpenses",
+    "InterestAndDividendIncomeExpenses",
+    "FinanceCosts",
+    "FinanceCost",
+    "InterestExpenseSummaryOfBusinessResults",
+    "InterestPaid",
+    "FinanceCostsIFRS",
+	"InterestExpensesNOE",//TOYOTA
+}
+
+//社債利息に該当するタグ一覧　使ってない！
+var bondInterestTags = []string{
+    "BondInterest",
+    "InterestOnBonds",
+    "InterestExpensesBonds",
+    "InterestPaidOnBonds",
+    "BondInterestExpense",
+	"BondInterestExpenses",
+    "InterestOnBonds",
+    "InterestExpensesOnCorporateBonds",
+}
+
+//手形売却損に該当するタグ一覧　使ってない！
+var noteLossTags = []string{
+    "LossOnSaleOfNotes",
+    "LossOnDiscountingBills",
+	"LossOnSalesOfNotesReceivable",
+    "LossOnSaleOfReceivables",
+    "LossOnFactoring",
+    "LossesOnSalesOfBillsReceivable",
+}
+
+//売上高に該当するタグ一覧
+var salesTags = []string{
+    "NetSales",
+    "NetSalesSummaryOfBusinessResults",
+    "OperatingRevenue",
+    "OperatingRevenues",
+    "OperatingRevenuesSummaryOfBusinessResults",
+    "RevenueFromOperations",
+    "Revenue",
+    "Revenues",
+    "RevenueIFRS",
+    "RevenueFromContractsWithCustomersIFRS",
+    "RevenueFromSaleOfGoodsIFRS",
+    "RevenueFromRenderingOfServicesIFRS",
+    "SalesRevenueNet",
+    "SalesRevenueGoodsNet",
+    "SalesRevenueServicesNet",
+    "RevenuesUSGAAP",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+}
+//完成品に該当するタグ一覧
+var finishedGoodsTags = []string{
+	"FinishedGoods",
+}
+//仕掛品に該当するタグ一覧
+var workInProcessTags = []string{
+	"WorkInProcess",
+}
+//原材料に該当するタグ一覧
+var rawMaterialsTags = []string{
+	"RawMaterials",
+	"RawMaterialsAndSupplies",
+}
 // タグ一覧に含まれているか(func GetXBRLContent()にて使用)
 func containsTag(tag string, list []string) bool {
 	for _, t := range list {
@@ -339,7 +442,18 @@ func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
 			"流動負債":   "",
 			"営業キャッシュフロー": "",
 			"前期純利益":  "",
-			"減価償却費":  "",
+			//"減価償却費":  "",
+			"利益剰余金合計": "",
+			"税引前当期利益": "",
+			"棚卸資産":   "",
+			"支払利息":   "",
+			"社債利息":   "",
+			"手形売却損": "",
+			"売上高":    "",
+			"完成品(棚卸資産)": "",
+			"仕掛品(棚卸資産)": "",
+			"原材料(棚卸資産)": "",
+			"その他(棚卸資産)": "",
 		}
 
 		for {
@@ -491,14 +605,87 @@ func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
 						results["提出日時"] = elem.Value
 					}
 				}
-
+/*
 				if se.Name.Local == "DepreciationAndAmortizationOperatingExpensesIFRS" {
 					decoder.DecodeElement(&elem, &se)
 					if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
 						results["減価償却費"] = elem.Value
 					}
+				}*/
+
+				if containsTag(se.Name.Local, retainedEarningsTags) {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
+						results["利益剰余金合計"] = elem.Value
+					}
 				}
 
+				if containsTag(se.Name.Local, preTaxIncomeTags) {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
+						results["税引前当期利益"] = elem.Value
+					}
+				}
+
+				if containsTag(se.Name.Local, inventoryTags) {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
+						results["棚卸資産"] = elem.Value
+					} 
+				}
+				if containsTag(se.Name.Local, finishedGoodsTags) {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
+						results["完成品(棚卸資産)"] = elem.Value
+					}
+				}
+				if containsTag(se.Name.Local, workInProcessTags) {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
+						results["仕掛品(棚卸資産)"] = elem.Value
+					}
+				}
+				if containsTag(se.Name.Local, rawMaterialsTags) {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
+						results["原材料(棚卸資産)"] = elem.Value
+					}
+				}
+				if se.Name.Local == "OtherCA" {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
+						results["その他(棚卸資産)"] = elem.Value
+					}
+				}
+				
+
+				if containsTag(se.Name.Local, interestExpenseTags) {
+					decoder.DecodeElement(&elem, &se)
+					//if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
+						results["支払利息"] = elem.Value
+					//}
+				}
+
+				if containsTag(se.Name.Local, bondInterestTags) {
+					decoder.DecodeElement(&elem, &se)
+					//if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
+						results["社債利息"] = elem.Value
+					//}
+				}
+
+				if containsTag(se.Name.Local, noteLossTags) {
+					decoder.DecodeElement(&elem, &se)
+					//if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
+						results["手形売却損"] = elem.Value
+					//}
+				}
+
+				if containsTag(se.Name.Local, salesTags) {
+					decoder.DecodeElement(&elem, &se)
+					//if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
+						results["売上高"] = elem.Value
+					//}
+				}
 			}
 		}
 
@@ -608,4 +795,70 @@ func Oscore(data []map[string]string) (float64, error) {
 		0.521*X9
 
 	return T, nil
+}
+//SAFscoreを計算する
+func SAFscore(data []map[string]string) (float64, error) {
+	// 使うキー一覧
+	keys := []string{
+		"総資産",
+		"利益剰余金合計",
+		"税引前当期利益",
+		"棚卸資産",
+		"支払利息",
+		"売上高",
+		"完成品(棚卸資産)",
+		"仕掛品(棚卸資産)",
+		"原材料(棚卸資産)",
+		"その他(棚卸資産)",
+	}
+	if data[0]["棚卸資産"] == "" {
+		data[0]["棚卸資産"] = "0"
+	}
+	if data[0]["完成品(棚卸資産)"] == "" {
+		data[0]["完成品(棚卸資産)"] = "0"
+	}
+	if data[0]["仕掛品(棚卸資産)"] == "" {
+		data[0]["仕掛品(棚卸資産)"] = "0"
+	}
+	if data[0]["原材料(棚卸資産)"] == "" {
+		data[0]["原材料(棚卸資産)"] = "0"
+	}
+	if data[0]["その他(棚卸資産)"] == "" {
+		data[0]["その他(棚卸資産)"] = "0"
+	}
+	// float64 の値を入れるマップ
+	values := make(map[string]float64)
+	// --- 当期データ data[0] ---
+	for _, k := range keys {
+		v := data[0][k]
+		f, err := strconv.ParseFloat(v, 64)
+		if err != nil {
+			return 0, fmt.Errorf("%s の数値変換に失敗（当期）: %v", k, err)
+		}
+		values[k] = f
+	}
+	// --- 値を取り出す ---
+	総資産 := values["総資産"]
+	利益剰余金合計 := values["利益剰余金合計"]
+	税引前当期利益 := values["税引前当期利益"]
+	棚卸資産 := values["棚卸資産"]
+	支払利息 := values["支払利息"]
+	売上高 := values["売上高"]
+	完成品 := values["完成品(棚卸資産)"]
+	仕掛品 := values["仕掛品(棚卸資産)"]
+	原材料 := values["原材料(棚卸資産)"]
+	その他 := values["その他(棚卸資産)"]
+	if 総資産 == 0 || 売上高 == 0 {
+		return 0, fmt.Errorf("総資産、売上高のいずれかが 0 です")
+	}
+	if 棚卸資産 == 0 {
+		棚卸資産 = 完成品 + 仕掛品 + 原材料 + その他
+	}
+	// --- SAF score 計算 ---
+	X1 := 利益剰余金合計 / 総資産 * 100
+	X2 := 税引前当期利益 / 総資産 * 100
+	X3 := 棚卸資産 * 12 / 売上高
+	X4 := 支払利息 / 売上高 * 100
+	SAF := 0.01036*X1 + 0.02682*X2 + 0.06610*X3 + 0.02368*X4 + 0.70773
+	return SAF, nil
 }
