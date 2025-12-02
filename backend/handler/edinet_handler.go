@@ -124,6 +124,7 @@ func GetFinancialData(w http.ResponseWriter, r *http.Request) {
 	} else {
 		fmt.Println("✅ 倒産可能性低")
 	}
+  
 	f, err := os.OpenFile("output.txt",
 	os.O_APPEND|os.O_CREATE|os.O_WRONLY, 0644)
 	if err != nil {
