@@ -108,4 +108,20 @@ func GetFinancialData(w http.ResponseWriter, r *http.Request) {
 	fmt.Printf("Oscoreの計算結果: %.4f\n", oscore)
 	log.Printf("Oscoreの計算結果: %.4f\n", oscore)
 	fmt.Printf("倒産確率: %.9f%%\n", (1/(1+math.Exp(-oscore)))*100)
+
+	// 9. SAFscoreの計算
+	safscore, err := edinet_api.SAFscore(results)
+	倒産判別点 := 0.68
+	fmt.Println("倒産判別点:", 倒産判別点)
+	if err != nil {
+		fmt.Println("SAFscoreの計算に失敗しました", err)
+		return
+	}
+	fmt.Printf("SAFscoreの計算結果: %.4f\n", safscore)
+	log.Printf("SAFscoreの計算結果: %.4f\n", safscore)
+	if safscore < 倒産判別点 {
+		fmt.Println("⚠️ 倒産可能性高")
+	} else {
+		fmt.Println("✅ 倒産可能性低")
+	}
 }
