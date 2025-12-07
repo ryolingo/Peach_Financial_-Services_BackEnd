@@ -152,6 +152,7 @@ var salesTags = []string{
 //完成品に該当するタグ一覧
 var finishedGoodsTags = []string{
 	"FinishedGoods",
+	"MerchandiseAndFinishedGoods",
 }
 //仕掛品に該当するタグ一覧
 var workInProcessTags = []string{
@@ -453,7 +454,7 @@ func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
 			"完成品(棚卸資産)": "",
 			"仕掛品(棚卸資産)": "",
 			"原材料(棚卸資産)": "",
-			"その他(棚卸資産)": "",
+			//"その他(棚卸資産)": "",
 		}
 
 		for {
@@ -651,12 +652,12 @@ func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
 						results["原材料(棚卸資産)"] = elem.Value
 					}
 				}
-				if se.Name.Local == "OtherCA" {
+				/*if se.Name.Local == "OtherCA" {
 					decoder.DecodeElement(&elem, &se)
 					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
 						results["その他(棚卸資産)"] = elem.Value
 					}
-				}
+				}*/
 				
 
 				if containsTag(se.Name.Local, interestExpenseTags) {
@@ -809,7 +810,7 @@ func SAFscore(data []map[string]string) (float64, error) {
 		"完成品(棚卸資産)",
 		"仕掛品(棚卸資産)",
 		"原材料(棚卸資産)",
-		"その他(棚卸資産)",
+		//"その他(棚卸資産)",
 	}
 	if data[0]["棚卸資産"] == "" {
 		data[0]["棚卸資産"] = "0"
@@ -823,9 +824,9 @@ func SAFscore(data []map[string]string) (float64, error) {
 	if data[0]["原材料(棚卸資産)"] == "" {
 		data[0]["原材料(棚卸資産)"] = "0"
 	}
-	if data[0]["その他(棚卸資産)"] == "" {
+	/*if data[0]["その他(棚卸資産)"] == "" {
 		data[0]["その他(棚卸資産)"] = "0"
-	}
+	}*/
 	// float64 の値を入れるマップ
 	values := make(map[string]float64)
 	// --- 当期データ data[0] ---
@@ -847,12 +848,12 @@ func SAFscore(data []map[string]string) (float64, error) {
 	完成品 := values["完成品(棚卸資産)"]
 	仕掛品 := values["仕掛品(棚卸資産)"]
 	原材料 := values["原材料(棚卸資産)"]
-	その他 := values["その他(棚卸資産)"]
+	//その他 := values["その他(棚卸資産)"]
 	if 総資産 == 0 || 売上高 == 0 {
 		return 0, fmt.Errorf("総資産、売上高のいずれかが 0 です")
 	}
 	if 棚卸資産 == 0 {
-		棚卸資産 = 完成品 + 仕掛品 + 原材料 + その他
+		棚卸資産 = 完成品 + 仕掛品 + 原材料 //+ その他
 	}
 	// --- SAF score 計算 ---
 	X1 := 利益剰余金合計 / 総資産 * 100
