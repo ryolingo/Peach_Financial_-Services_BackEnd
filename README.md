@@ -133,3 +133,15 @@ func CalculateOScore(data FinancialData) (OScoreResult, error) {
 	return result, nil
 }
 ```
+
+``` go
+// --- SAF score 計算 ---
+	X1 := 利益剰余金合計 / 総資産 * 100
+	X2 := 税引前当期利益 / 総資産 * 100
+	X3 := 棚卸資産 * 12 / 売上高
+	X4 := 支払利息 / 売上高 * 100
+	SAF := 0.01036*X1 + 0.02682*X2 + 0.06610*X3 + 0.02368*X4 + 0.70773
+
+```
+棚卸資産が見つからないときは
+完成品 + 仕掛品 + 原材料の値で概算してます
