@@ -54,6 +54,12 @@ func main() {
 
 	// "/api/financial_data" URLへのアクセスがあったら、handler.GetFinancialData関数を呼び出すよ
 	http.HandleFunc("/api/financial_data", handler.GetFinancialData)
+	
+	// "/api/financial_data_batch" URLへのアクセスがあったら、handler.GetFinancialDataBatch関数を呼び出す
+	http.HandleFunc("/api/financial_data_batch", handler.GetFinancialDataBatch)
+	
+	// "/api/financial_data_batch_textile" URLへのアクセスがあったら、handler.GetFinancialDataBatchTextile関数を呼び出す
+	http.HandleFunc("/api/financial_data_batch_textile", handler.GetFinancialDataBatchTextile)
 
 	// サーバーをポート8080で起動
 	log.Println("Webサーバーをポート8080で起動...")

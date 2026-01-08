@@ -59,6 +59,15 @@ var OperatingCFTags = []string{
 	"NetCashProvidedByOperatingActivitiesUSGAAP",
 }
 
+// 当期純利益に該当するタグ一覧（これを追加！）
+var netIncomeTags = []string{
+	"NetIncomeLossSummaryOfBusinessResults",
+    "ProfitLossAttributableToOwnersOfParent", // ←三井・三菱はこれ！
+    "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+    "NetIncome",
+    "ProfitLoss",
+}
+
 // 利益剰余金に該当するタグ一覧
 var retainedEarningsTags = []string{
     "RetainedEarnings",
@@ -129,16 +138,23 @@ var noteLossTags = []string{
     "LossesOnSalesOfBillsReceivable",
 }
 
-//売上高に該当するタグ一覧
+// 売上高に該当するタグ一覧（修正版）
 var salesTags = []string{
     "NetSales",
     "NetSalesSummaryOfBusinessResults",
     "OperatingRevenue",
     "OperatingRevenues",
     "OperatingRevenuesSummaryOfBusinessResults",
+    // ▼ 追加: 不動産業界などでよく使われる連番タグ
+    "OperatingRevenue1",
+    "OperatingRevenue2", 
+
     "RevenueFromOperations",
     "Revenue",
     "Revenues",
+    "RevenueIFRS",
+
+
     "RevenueIFRS",
     "RevenueFromContractsWithCustomersIFRS",
     "RevenueFromSaleOfGoodsIFRS",
@@ -335,24 +351,232 @@ func cleanupRawFilesKeepLatest() {
 	}
 }
 
-//docIDを会社名を使ってソートをする
-func CompanydocIDs(docs []EdinetResponse,companyName string) ([]string, error) {
+// 会社名から接頭辞と接尾辞を除去するヘルパー関数
+func normalizeCompanyName(name string) string {
+	// よくある接頭辞を除去
+	prefixes := []string{"株式会社", "有限会社", "合同会社", "合資会社", "合名会社", "一般社団法人", "一般財団法人", "公益社団法人", "公益財団法人"}
+	normalized := name
+	for _, prefix := range prefixes {
+		if strings.HasPrefix(normalized, prefix) {
+			normalized = strings.TrimPrefix(normalized, prefix)
+			break
+		}
+	}
+	
+	// よくある接尾辞を除去
+	suffixes := []string{"株式会社", "有限会社", "合同会社", "合資会社", "合名会社", "（株）", "（有）", "（合）", "（合資）", "（合名）"}
+	for _, suffix := range suffixes {
+		if strings.HasSuffix(normalized, suffix) {
+			normalized = strings.TrimSuffix(normalized, suffix)
+			break
+		}
+	}
+	
+	// 前後の空白を除去
+	normalized = strings.TrimSpace(normalized)
+	return normalized
+}
+
+//docIDを会社名を使ってソートをする（部分一致対応、接頭辞無視）
+func CompanydocIDs(docs []EdinetResponse, companyName string) ([]string, error) {
 	var docID []string
+	var foundNames []string // デバッグ用：見つかった会社名のリスト
+	
+	// 検索用の会社名を正規化（接頭辞を除去）
+	normalizedCompanyName := normalizeCompanyName(companyName)
+	
 	if len(docs) > 0 {
 		for day := 0; day < len(docs); day++ {
-		for i := 0; i < len(docs[day].Results); i++ {
-			if (docs[day].Results[i].XbrlFlag == "1" && docs[day].Results[i].DocTypeCode == "120") {
-			if docs[day].Results[i].FilerName == companyName {
-    	docID = append(docID, docs[day].Results[i].DocID)
+			for i := 0; i < len(docs[day].Results); i++ {
+				if (docs[day].Results[i].XbrlFlag == "1" && docs[day].Results[i].DocTypeCode == "120") {
+					filerName := docs[day].Results[i].FilerName
+					normalizedFilerName := normalizeCompanyName(filerName)
+					
+					// 完全一致（正規化後）
+					if normalizedFilerName == normalizedCompanyName || filerName == companyName {
+						docID = append(docID, docs[day].Results[i].DocID)
+						if !contains(foundNames, filerName) {
+							foundNames = append(foundNames, filerName)
+						}
+					} else {
+						// 部分一致を試す（正規化後の会社名が含まれているか）
+						if strings.Contains(normalizedFilerName, normalizedCompanyName) || 
+						   strings.Contains(normalizedCompanyName, normalizedFilerName) ||
+						   strings.Contains(filerName, companyName) || 
+						   strings.Contains(companyName, filerName) {
+							docID = append(docID, docs[day].Results[i].DocID)
+							if !contains(foundNames, filerName) {
+								foundNames = append(foundNames, filerName)
+							}
+						}
+					}
+				}
 			}
 		}
+	}
+	
+	if len(docID) == 0 {
+		// デバッグ情報：類似する会社名を探す
+		var similarNames []string
+		if len(docs) > 0 {
+			for day := 0; day < len(docs); day++ {
+				for i := 0; i < len(docs[day].Results); i++ {
+					if docs[day].Results[i].XbrlFlag == "1" && docs[day].Results[i].DocTypeCode == "120" {
+						filerName := docs[day].Results[i].FilerName
+						// 会社名の一部が含まれているかチェック（2文字以上）
+						if len(companyName) >= 2 {
+							for j := 0; j <= len(companyName)-2; j++ {
+								substr := companyName[j:min(j+3, len(companyName))]
+								if len(substr) >= 2 && strings.Contains(filerName, substr) {
+									if !contains(similarNames, filerName) {
+										similarNames = append(similarNames, filerName)
+									}
+									break
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		if len(similarNames) > 0 {
+			return nil, fmt.Errorf("len(docID) == 0 (類似する会社名: %v)", similarNames[:min(5, len(similarNames))])
+		}
+		return nil, fmt.Errorf("len(docID) == 0")
+	}
+	
+	// 重複を除去
+	uniqueDocIDs := make(map[string]bool)
+	var uniqueDocIDList []string
+	for _, id := range docID {
+		if !uniqueDocIDs[id] {
+			uniqueDocIDs[id] = true
+			uniqueDocIDList = append(uniqueDocIDList, id)
 		}
 	}
+	
+	if len(foundNames) > 0 {
+		fmt.Printf("   見つかった会社名: %v\n", foundNames)
 	}
-	if len(docID) == 0 {
-		return nil , fmt.Errorf("len(docID) == 0")
+	
+	return uniqueDocIDList, nil
+}
+
+// 証券コードでdocIDを取得する関数
+// すべてのdocIDを取得し、XBRLから証券コードを抽出してマッチング
+func CompanydocIDsBySecurityCode(docs []EdinetResponse, securityCode string) ([]string, error) {
+	var matchedDocIDs []string
+	
+	// まず、すべての有価証券報告書のdocIDを取得
+	var allDocIDs []string
+	for _, doc := range docs {
+		for _, result := range doc.Results {
+			if result.XbrlFlag == "1" && result.DocTypeCode == "120" {
+				allDocIDs = append(allDocIDs, result.DocID)
+			}
+		}
 	}
-	return docID ,nil
+	
+	if len(allDocIDs) == 0 {
+		return nil, fmt.Errorf("有価証券報告書が見つかりません")
+	}
+	
+	// 各docIDのXBRLから証券コードを抽出してマッチング
+	// 注意: これは時間がかかる可能性があるため、必要に応じて最適化が必要
+	fmt.Printf("証券コード %s でマッチング中... (%d件のdocIDを確認)\n", securityCode, len(allDocIDs))
+	
+	// バッチ処理: 一度にすべてのdocIDを処理するのではなく、必要に応じて最適化
+	// ここでは簡易実装として、最初の100件まで確認
+	maxCheck := 100
+	if len(allDocIDs) > maxCheck {
+		fmt.Printf("警告: docIDが多すぎます。最初の%d件のみ確認します\n", maxCheck)
+		allDocIDs = allDocIDs[:maxCheck]
+	}
+	
+	for i, docID := range allDocIDs {
+		if (i+1)%10 == 0 {
+			fmt.Printf("  進捗: %d/%d\n", i+1, len(allDocIDs))
+		}
+		
+		// XBRLファイルから証券コードを抽出
+		securityCodeFromXBRL, err := ExtractSecurityCodeFromXBRL(docID)
+		if err != nil {
+			// エラーは無視して続行（一部のファイルが読めない可能性がある）
+			continue
+		}
+		
+		// 証券コードが一致するか確認
+		if securityCodeFromXBRL == securityCode {
+			matchedDocIDs = append(matchedDocIDs, docID)
+			fmt.Printf("  ✅ マッチ: docID=%s, 証券コード=%s\n", docID, securityCodeFromXBRL)
+		}
+	}
+	
+	if len(matchedDocIDs) == 0 {
+		return nil, fmt.Errorf("証券コード %s に一致するdocIDが見つかりませんでした", securityCode)
+	}
+	
+	return matchedDocIDs, nil
+}
+
+// XBRLファイルから証券コードを抽出するヘルパー関数（公開関数）
+func ExtractSecurityCodeFromXBRL(docID string) (string, error) {
+	// XBRLファイルのあるフォルダ
+	xbrlDir := filepath.Join("extracted_edinet_" + docID, "XBRL", "PublicDoc")
+	
+	// フォルダ内の .xbrl ファイルを探す
+	files, err := filepath.Glob(filepath.Join(xbrlDir, "*.xbrl"))
+	if err != nil {
+		return "", err
+	}
+	if len(files) == 0 {
+		return "", fmt.Errorf("XBRLファイルが見つかりません")
+	}
+	
+	// 最初のXBRLファイルを開く
+	file, err := os.Open(files[0])
+	if err != nil {
+		return "", err
+	}
+	defer file.Close()
+	
+	decoder := xml.NewDecoder(file)
+	
+	for {
+		tok, err := decoder.Token()
+		if err != nil {
+			break
+		}
+		switch se := tok.(type) {
+		case xml.StartElement:
+			if se.Name.Local == "SecurityCodeDEI" {
+				var elem GenericElement
+				decoder.DecodeElement(&elem, &se)
+				if strings.Contains(elem.ContextRef, "FilingDateInstant") {
+					return elem.Value, nil
+				}
+			}
+		}
+	}
+	
+	return "", fmt.Errorf("証券コードが見つかりませんでした")
+}
+
+// ヘルパー関数
+func contains(slice []string, item string) bool {
+	for _, s := range slice {
+		if s == item {
+			return true
+		}
+	}
+	return false
+}
+
+func min(a, b int) int {
+	if a < b {
+		return a
+	}
+	return b
 }
 //zipの解凍
 func Meltzip(Docs []string) error {
@@ -433,6 +657,7 @@ func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
 
 		results := map[string]string{
 			"会社名":    "",
+			"証券コード": "",
 			"提出日時":  "",
 			"本店所在地":    "",
 			"総資産":    "",
@@ -480,20 +705,23 @@ func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
 					}
 				}
 
-				if se.Name.Local == "NetIncomeLossSummaryOfBusinessResults" {
+				if containsTag(se.Name.Local, netIncomeTags) {
 					decoder.DecodeElement(&elem, &se)
-				
-					// 今期（CurrentYearDuration）
+					
+					// 今期
 					if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
-						results["当期純利益"] = elem.Value
+						if results["当期純利益"] == "" {
+							results["当期純利益"] = elem.Value
+						}
 					}
-				
-					// 前期（Prior1YearDuration）
+					
+					// 前期
 					if strings.Contains(elem.ContextRef, "Prior1YearDuration") {
-						results["前期純利益"] = elem.Value
+						if results["前期純利益"] == "" {
+							results["前期純利益"] = elem.Value
+						}
 					}
-				}
-				
+				}	
 				if se.Name.Local == "Assets"  {
 					decoder.DecodeElement(&elem, &se)
 					if strings.Contains(elem.ContextRef, "CurrentYearInstant") {
@@ -600,6 +828,14 @@ func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
 					}
 				}
 
+				// 証券コードを抽出
+				if se.Name.Local == "SecurityCodeDEI" {
+					decoder.DecodeElement(&elem, &se)
+					if strings.Contains(elem.ContextRef, "FilingDateInstant") {
+						results["証券コード"] = elem.Value
+					}
+				}
+
 				if se.Name.Local == "FilingDateCoverPage" {
 					decoder.DecodeElement(&elem, &se)
 					if strings.Contains(elem.ContextRef, "FilingDateInstant") {
@@ -683,9 +919,15 @@ func GetXBRLContent(docIDs []string) ([]map[string]string,error) {
 
 				if containsTag(se.Name.Local, salesTags) {
 					decoder.DecodeElement(&elem, &se)
-					//if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
-						results["売上高"] = elem.Value
-					//}
+					
+					// コンテキストが「今期」かチェック（細かい名前の違いを吸収するため部分一致推奨）
+					if strings.Contains(elem.ContextRef, "CurrentYearDuration") {
+						// ★重要：すでに数値が入っているなら上書きしない（優先度の高いタグを先に拾ったと仮定）
+						// または、今拾った値が「空文字以外」なら採用する
+						if results["売上高"] == "" && elem.Value != "" {
+							results["売上高"] = elem.Value
+						}
+					}
 				}
 			}
 		}
@@ -827,6 +1069,12 @@ func SAFscore(data []map[string]string) (float64, error) {
 	/*if data[0]["その他(棚卸資産)"] == "" {
 		data[0]["その他(棚卸資産)"] = "0"
 	}*/
+	if data[0]["支払利息"] == "" {
+		data[0]["支払利息"] = "0"
+	}
+	if data[0]["売上高"] == "" {
+		data[0]["売上高"] = "0"
+	}
 	// float64 の値を入れるマップ
 	values := make(map[string]float64)
 	// --- 当期データ data[0] ---
