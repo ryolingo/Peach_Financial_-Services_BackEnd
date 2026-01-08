@@ -9,3 +9,6 @@ type FinancialData struct {
 	Sales  int `json:"sales"`
 	Profit int `json:"profit"`
 }
+
+
+
